@@ -1,0 +1,12 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "klein-star-eins")(type "KiCad")(uri "${KIPRJMOD}/klein-star-eins.kicad_sym")(options "")(descr "Parts that are not in gigalib"))
+  (lib (name "Murata_GRM_0402")(type "KiCad")(uri "${GIGALIB_DIR}/parts/mlcc/murata/symbols/Murata_GRM_0402.kicad_sym")(options "")(descr "gigalib"))
+  (lib (name "Murata_GRM_0603")(type "KiCad")(uri "${GIGALIB_DIR}/parts/mlcc/murata/symbols/Murata_GRM_0603.kicad_sym")(options "")(descr "gigalib"))
+  (lib (name "Murata_GRM_0805")(type "KiCad")(uri "${GIGALIB_DIR}/parts/mlcc/murata/symbols/Murata_GRM_0805.kicad_sym")(options "")(descr "gigalib"))
+  (lib (name "Murata_GRM_1210")(type "KiCad")(uri "${GIGALIB_DIR}/parts/mlcc/murata/symbols/Murata_GRM_1210.kicad_sym")(options "")(descr "gigalib"))
+  (lib (name "Panasonic_ERJ_0402")(type "KiCad")(uri "${GIGALIB_DIR}/parts/resistors/panasonic/symbols/Panasonic_ERJ_0402.kicad_sym")(options "")(descr "gigalib"))
+  (lib (name "Vishay_Inductors")(type "KiCad")(uri "${GIGALIB_DIR}/parts/inductors/vishay/symbols/Vishay_Inductors.kicad_sym")(options "")(descr "gigalib"))
+  (lib (name "Winbond_Flash")(type "KiCad")(uri "${GIGALIB_DIR}/parts/flash/winbond/symbols/Winbond_Flash.kicad_sym")(options "")(descr "gigalib"))
+  (lib (name "Abracon_Crystals")(type "KiCad")(uri "${GIGALIB_DIR}/parts/crystals/abracon/symbols/Abracon_Crystals.kicad_sym")(options "")(descr "gigalib"))
+)

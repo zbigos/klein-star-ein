@@ -1,0 +1,87 @@
+# Draws the board from three sides on every push, from hw/klein-star-eins.kicad_pcb.
+# The pictures are attached to the run; those of master also go to the branch
+# "renders", which holds only the latest ones. The README shows them from there.
+name: Render
+
+on:
+  push:
+    branches: ["**", "!renders"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  BOARD: hw/klein-star-eins.kicad_pcb
+  KICAD: kicad/kicad:10.0
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+
+      - name: Look for the board
+        id: board
+        run: |
+          if [ -f "$BOARD" ]; then echo "found=yes" >> "$GITHUB_OUTPUT"
+          else echo "No \`$BOARD\` in this push, so there is nothing to draw yet." >> "$GITHUB_STEP_SUMMARY"; fi
+
+      # only the models that the board uses, from gigalib and, for the other parts, from KiCad's own library;
+      # the rest are in hw/3dmodels
+      - name: Fetch the 3D models
+        if: steps.board.outputs.found
+        run: |
+          fetch() {  # name, repository, variable in the model paths
+            git clone -q --depth 1 --filter=blob:none --no-checkout "$2" "$RUNNER_TEMP/$1"
+            cd "$RUNNER_TEMP/$1"
+            grep -oP "\(model \"\\$\{$3\}\K/[^\"]+" "$GITHUB_WORKSPACE/$BOARD" | sort -u > "../$1.models"
+            git sparse-checkout set --no-cone --stdin < "../$1.models"
+            git checkout -q
+            while read -r model; do
+              [ -f ".$model" ] || echo "::warning::$1 has no model $model"
+            done < "../$1.models"
+          }
+          fetch gigalib https://github.com/zbigos/kicad-gigalib GIGALIB_DIR
+          fetch kicad https://gitlab.com/kicad/libraries/kicad-packages3D KICAD10_3DMODEL_DIR
+
+      - name: Draw
+        if: steps.board.outputs.found
+        run: |
+          mkdir -m 777 pictures
+          draw() {
+            docker run --rm -u root -e GIGALIB_DIR=/gigalib -e KICAD10_3DMODEL_DIR=/kicad3d \
+              -v "$RUNNER_TEMP/gigalib:/gigalib:ro" -v "$RUNNER_TEMP/kicad:/kicad3d:ro" -v "$PWD:/board" -w /board "$KICAD" \
+              kicad-cli pcb render --quality high --background opaque --width 2400 --height 1600 "${@:2}" -o "pictures/$1.png" "$BOARD"
+          }
+          draw top --side top
+          draw bottom --side bottom
+          draw angled --side top --perspective --zoom 0.8 --rotate "-45,0,30"
+
+      - uses: actions/upload-artifact@v6
+        if: steps.board.outputs.found
+        with:
+          name: board
+          path: pictures/
+
+      - name: Publish
+        if: steps.board.outputs.found && github.ref == 'refs/heads/master'
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cd pictures
+          git init -q -b renders
+          git add -- *.png
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "Board at ${GITHUB_SHA::7}"
+          git push -qf "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY" renders
+          for side in top bottom angled; do
+            echo "![$side](https://github.com/$GITHUB_REPOSITORY/blob/$(git rev-parse HEAD)/$side.png?raw=true)" >> "$GITHUB_STEP_SUMMARY"
+          done

@@ -1,0 +1,9 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "klein-star-eins")(type "KiCad")(uri "${KIPRJMOD}/klein-star-eins.pretty")(options "")(descr "Parts that are not in gigalib"))
+  (lib (name "Murata_MLCC")(type "KiCad")(uri "${GIGALIB_DIR}/parts/mlcc/murata/footprints/Murata_MLCC.pretty")(options "")(descr "gigalib"))
+  (lib (name "Panasonic_Resistors")(type "KiCad")(uri "${GIGALIB_DIR}/parts/resistors/panasonic/footprints/Panasonic_Resistors.pretty")(options "")(descr "gigalib"))
+  (lib (name "Vishay_Inductors")(type "KiCad")(uri "${GIGALIB_DIR}/parts/inductors/vishay/footprints/Vishay_Inductors.pretty")(options "")(descr "gigalib"))
+  (lib (name "Winbond_Packages")(type "KiCad")(uri "${GIGALIB_DIR}/parts/flash/winbond/footprints/Winbond_Packages.pretty")(options "")(descr "gigalib"))
+  (lib (name "Abracon_Crystals")(type "KiCad")(uri "${GIGALIB_DIR}/parts/crystals/abracon/footprints/Abracon_Crystals.pretty")(options "")(descr "gigalib"))
+)

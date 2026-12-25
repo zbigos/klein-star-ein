@@ -1,4 +1,4 @@
-# Draws the board from three sides on every push, from hw/klein-star-eins.kicad_pcb.
+# Draws the board from three sides on every push, from hw/klein-star-ein.kicad_pcb.
 # The pictures are attached to the run; those of master also go to the branch
 # "renders", which holds only the latest ones. The README shows them from there.
 name: Render
@@ -16,7 +16,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  BOARD: hw/klein-star-eins.kicad_pcb
+  BOARD: hw/klein-star-ein.kicad_pcb
   KICAD: kicad/kicad:10.0
 
 jobs:

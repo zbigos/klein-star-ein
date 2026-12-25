@@ -1,6 +1,6 @@
 (sym_lib_table
   (version 7)
-  (lib (name "klein-star-eins")(type "KiCad")(uri "${KIPRJMOD}/klein-star-eins.kicad_sym")(options "")(descr "Parts that are not in gigalib"))
+  (lib (name "klein-star-ein")(type "KiCad")(uri "${KIPRJMOD}/klein-star-ein.kicad_sym")(options "")(descr "Parts that are not in gigalib"))
   (lib (name "Murata_GRM_0402")(type "KiCad")(uri "${GIGALIB_DIR}/parts/mlcc/murata/symbols/Murata_GRM_0402.kicad_sym")(options "")(descr "gigalib"))
   (lib (name "Murata_GRM_0603")(type "KiCad")(uri "${GIGALIB_DIR}/parts/mlcc/murata/symbols/Murata_GRM_0603.kicad_sym")(options "")(descr "gigalib"))
   (lib (name "Murata_GRM_0805")(type "KiCad")(uri "${GIGALIB_DIR}/parts/mlcc/murata/symbols/Murata_GRM_0805.kicad_sym")(options "")(descr "gigalib"))

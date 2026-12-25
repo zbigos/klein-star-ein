@@ -552,7 +552,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "klein-star-eins:+1V0"
+		(symbol "klein-star-ein:+1V0"
 			(power global)
 			(pin_names
 				(offset 0)
@@ -688,7 +688,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "klein-star-eins:+1V35"
+		(symbol "klein-star-ein:+1V35"
 			(power global)
 			(pin_names
 				(offset 0)
@@ -824,7 +824,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "klein-star-eins:+1V8"
+		(symbol "klein-star-ein:+1V8"
 			(power global)
 			(pin_names
 				(offset 0)
@@ -960,7 +960,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "klein-star-eins:+3V3"
+		(symbol "klein-star-ein:+3V3"
 			(power global)
 			(pin_names
 				(offset 0)
@@ -1096,7 +1096,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "klein-star-eins:+5V"
+		(symbol "klein-star-ein:+5V"
 			(power global)
 			(pin_names
 				(offset 0)
@@ -1232,7 +1232,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "klein-star-eins:GND"
+		(symbol "klein-star-ein:GND"
 			(power global)
 			(pin_names
 				(offset 0)
@@ -1543,7 +1543,7 @@
 		(uuid "a8332c3b-a2ef-5f51-8ca9-75c7d0d21a03")
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 68.58 142.24 0)
 		(unit 1)
 		(body_style 1)
@@ -1610,7 +1610,7 @@
 			(uuid "96cbd1d8-7479-4297-b6a8-bb2659697812")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a"
 					(reference "#PWR0238")
 					(unit 1)
@@ -1686,7 +1686,7 @@
 			(uuid "d1f4f7eb-af84-4159-a9b2-6c21ecf4b3d9")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a"
 					(reference "#FLG0227")
 					(unit 1)
@@ -1762,7 +1762,7 @@
 			(uuid "b5c9ceae-b1ca-4bbf-b6d3-0d83daab03f8")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a"
 					(reference "#FLG0229")
 					(unit 1)
@@ -1838,7 +1838,7 @@
 			)
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a"
 					(reference "H3")
 					(unit 1)
@@ -1847,7 +1847,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:+1V0")
+		(lib_id "klein-star-ein:+1V0")
 		(at 106.68 127 0)
 		(unit 1)
 		(body_style 1)
@@ -1914,7 +1914,7 @@
 			(uuid "4a36e79f-e314-4dad-b436-6fe93939e524")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a"
 					(reference "#PWR0232")
 					(unit 1)
@@ -1990,7 +1990,7 @@
 			)
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a"
 					(reference "H4")
 					(unit 1)
@@ -2066,7 +2066,7 @@
 			(uuid "b87fc3a6-fa86-4565-8075-11ea65e65c4a")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a"
 					(reference "#FLG0237")
 					(unit 1)
@@ -2075,7 +2075,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:+1V35")
+		(lib_id "klein-star-ein:+1V35")
 		(at 30.48 142.24 0)
 		(unit 1)
 		(body_style 1)
@@ -2142,7 +2142,7 @@
 			(uuid "e25c20e3-dc65-43ad-9eca-00cbb8334698")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a"
 					(reference "#PWR0236")
 					(unit 1)
@@ -2218,7 +2218,7 @@
 			)
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a"
 					(reference "H2")
 					(unit 1)
@@ -2328,7 +2328,7 @@
 			(uuid "e996d2b9-e5d6-4fb2-b25f-59075aeeffc8")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a"
 					(reference "J4")
 					(unit 1)
@@ -2337,7 +2337,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:+3V3")
+		(lib_id "klein-star-ein:+3V3")
 		(at 68.58 127 0)
 		(unit 1)
 		(body_style 1)
@@ -2404,7 +2404,7 @@
 			(uuid "e1f2c830-4f9c-4df4-bea6-115276f74ac9")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a"
 					(reference "#PWR0230")
 					(unit 1)
@@ -2480,7 +2480,7 @@
 			(uuid "d8f80168-76b9-4723-9aa9-3e1241d89204")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a"
 					(reference "#FLG0233")
 					(unit 1)
@@ -2556,7 +2556,7 @@
 			(uuid "b18cce62-4382-4dbb-bbeb-5a048bfbf0d2")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a"
 					(reference "#FLG0231")
 					(unit 1)
@@ -2632,7 +2632,7 @@
 			(uuid "36083880-1ff4-426c-a66d-5bd2e744359a")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a"
 					(reference "#FLG0235")
 					(unit 1)
@@ -2641,7 +2641,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:+1V8")
+		(lib_id "klein-star-ein:+1V8")
 		(at 144.78 127 0)
 		(unit 1)
 		(body_style 1)
@@ -2708,7 +2708,7 @@
 			(uuid "7302aa16-c285-47ee-aca1-83bd77b4f4cc")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a"
 					(reference "#PWR0234")
 					(unit 1)
@@ -2717,7 +2717,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:+5V")
+		(lib_id "klein-star-ein:+5V")
 		(at 30.48 127 0)
 		(unit 1)
 		(body_style 1)
@@ -2784,7 +2784,7 @@
 			(uuid "f33db43d-0514-4ff6-abc1-ec71cf4eeed9")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a"
 					(reference "#PWR0228")
 					(unit 1)
@@ -2860,7 +2860,7 @@
 			)
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a"
 					(reference "H1")
 					(unit 1)
@@ -2907,7 +2907,7 @@
 			)
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a"
 					(page "7")
 				)
@@ -2953,7 +2953,7 @@
 			)
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a"
 					(page "2")
 				)
@@ -2999,7 +2999,7 @@
 			)
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a"
 					(page "3")
 				)
@@ -3045,7 +3045,7 @@
 			)
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a"
 					(page "12")
 				)
@@ -3091,7 +3091,7 @@
 			)
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a"
 					(page "5")
 				)
@@ -3137,7 +3137,7 @@
 			)
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a"
 					(page "13")
 				)
@@ -3183,7 +3183,7 @@
 			)
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a"
 					(page "9")
 				)
@@ -3229,7 +3229,7 @@
 			)
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a"
 					(page "11")
 				)
@@ -3275,7 +3275,7 @@
 			)
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a"
 					(page "8")
 				)
@@ -3321,7 +3321,7 @@
 			)
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a"
 					(page "4")
 				)
@@ -3367,7 +3367,7 @@
 			)
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a"
 					(page "10")
 				)
@@ -3413,7 +3413,7 @@
 			)
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a"
 					(page "6")
 				)

@@ -5,7 +5,7 @@
 	(uuid "cd580299-a398-5c77-9735-d4c06fafb7ad")
 	(paper "A4")
 	(lib_symbols
-		(symbol "klein-star-eins:XC7A100T-2FGG484I"
+		(symbol "klein-star-ein:XC7A100T-2FGG484I"
 			(pin_names
 				(offset 1.016)
 			)
@@ -9327,7 +9327,7 @@
 		(uuid "f52864a0-7521-58a9-bcaf-1400627b9017")
 	)
 	(symbol
-		(lib_id "klein-star-eins:XC7A100T-2FGG484I")
+		(lib_id "klein-star-ein:XC7A100T-2FGG484I")
 		(at 53.34 68.58 0)
 		(unit 3)
 		(body_style 1)
@@ -10842,7 +10842,7 @@
 			(uuid "97f4867c-703b-41ac-b0f9-695340388ad6")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/dfdb8f19-8221-537f-92f9-0adf20db57a2"
 					(reference "U1")
 					(unit 3)

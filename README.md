@@ -1,13 +1,13 @@
-# klein-star-eins
+# klein-star-ein
 
 An Artix-7 board: XC7A100T-2FGG484 with 16-bit DDR3L (two x8 chips), USB-C power in, and an RP2040 as USB-JTAG and UART bridge. A KiCad 10 project, 10 copper layers, 60 x 54 mm. Layout is still in progress.
 
-![The board](https://github.com/zbigos/klein-star-eins/blob/renders/angled.png?raw=true)
+![The board](https://github.com/zbigos/klein-star-ein/blob/renders/angled.png?raw=true)
 
 ## Opening it
 
 1. Clone [gigalib](https://github.com/zbigos/kicad-gigalib) and set `GIGALIB_DIR` to your copy under **Preferences → Configure Paths**.
-2. Open `hw/klein-star-eins.kicad_pro`.
+2. Open `hw/klein-star-ein.kicad_pro`.
 
 The library tables are in the project, so there are no libraries to add by hand.
 
@@ -15,7 +15,7 @@ The library tables are in the project, so there are no libraries to add by hand.
 
 | File | What is on it |
 |---|---|
-| `klein-star-eins` | top sheet, free I/O connectors |
+| `klein-star-ein` | top sheet, free I/O connectors |
 | `ch0_bank34`, `ch0_bank35` | DDR3L: address and command, data and both memory chips |
 | `ddr3_term` | fly-by termination, VTT and VREF |
 | `bank13` to `bank16`, `gtp_216` | the other FPGA banks |
@@ -26,13 +26,12 @@ The library tables are in the project, so there are no libraries to add by hand.
 
 ## Parts that are not in gigalib
 
-All capacitors, resistors and inductors, the RP2040's flash (U7) and its crystal (Y2), and the clock (X1) come from gigalib. These don't:
+All capacitors, resistors and inductors, the flash chips of the FPGA and the RP2040 (U4, U7, the same W25Q128JV), the RP2040's crystal (Y2) and the clock (X1) come from gigalib. These don't:
 
 | Ref | Part | Symbol | Footprint |
 |---|---|---|---|
 | U1 | XC7A100T-2FGG484I | project | KiCad |
 | U2, U3 | MT41K512M8DA-107:P | project | project |
-| U4 | MT25QL128ABA1EW9-0SIT | project | KiCad |
 | U5 | TPS51200DRCR | project | KiCad |
 | U6 | RP2040 | project | KiCad |
 | U8 | USBLC6-2SC6 | project | KiCad |
@@ -45,7 +44,7 @@ All capacitors, resistors and inductors, the RP2040's flash (U7) and its crystal
 | SW1 to SW3 | TL3342, PTS810 buttons | project | KiCad |
 | H1 to H4 | M3 mounting holes | KiCad | KiCad |
 
-"project" is `hw/klein-star-eins.kicad_sym` and `hw/klein-star-eins.pretty`.
+"project" is `hw/klein-star-ein.kicad_sym` and `hw/klein-star-ein.pretty`.
 
 ## System clock
 
@@ -59,7 +58,7 @@ create_clock -name clk100 -period 10.000 [get_ports clk100_p]
 
 ## Render
 
-Every push draws the board from above, below and at an angle. The pictures are attached to the run under Actions. Those of `master` also go to the branch [`renders`](https://github.com/zbigos/klein-star-eins/tree/renders).
+Every push draws the board from above, below and at an angle. The pictures are attached to the run under Actions. Those of `master` also go to the branch [`renders`](https://github.com/zbigos/klein-star-ein/tree/renders).
 
 ### Blender
 

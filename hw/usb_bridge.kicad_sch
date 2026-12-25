@@ -3859,7 +3859,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Winbond_Flash:W25Q16JVSNIQ"
+		(symbol "Winbond_Flash:W25Q128JVSIQ"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -3875,7 +3875,7 @@
 					)
 				)
 			)
-			(property "Value" "W25Q16JVSNIQ"
+			(property "Value" "W25Q128JVSIQ"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3885,7 +3885,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Winbond_Packages:SOIC-8-150mil_Winbond_SN"
+			(property "Footprint" "Winbond_Packages:SOIC-8-208mil_Winbond_SS"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3896,7 +3896,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.winbond.com/resource-files/W25Q16JV%20SPI%20RevI%2012242024%20Plus.pdf"
+			(property "Datasheet" "https://www.winbond.com/resource-files/W25Q128JV%20RevH%2003102021%20Plus.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3907,7 +3907,7 @@
 					)
 				)
 			)
-			(property "Description" "16 Mbit QSPI NOR flash, 2.7-3.6 V, SOIC-8 150mil, Quad enabled at factory (QE=1)"
+			(property "Description" "128 Mbit QSPI NOR flash, 2.7-3.6 V, SOIC-8 208mil, Quad enabled at factory (QE=1)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3918,7 +3918,7 @@
 					)
 				)
 			)
-			(property "Spec" "16 Mbit 3.3V SOIC-8 150mil"
+			(property "Spec" "128 Mbit 3.3V SOIC-8 208mil"
 				(at 0 -20.32 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3939,7 +3939,7 @@
 					)
 				)
 			)
-			(property "MPN" "W25Q16JVSNIQ"
+			(property "MPN" "W25Q128JVSIQ"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3972,7 +3972,7 @@
 					)
 				)
 			)
-			(property "Capacity" "16 Mbit (2 MB)"
+			(property "Capacity" "128 Mbit (16 MB)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4005,7 +4005,7 @@
 					)
 				)
 			)
-			(property "Package" "SOIC-8 150mil"
+			(property "Package" "SOIC-8 208mil"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4038,7 +4038,7 @@
 					)
 				)
 			)
-			(property "Series" "W25Q16JV"
+			(property "Series" "W25Q128JV"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4049,7 +4049,7 @@
 					)
 				)
 			)
-			(symbol "W25Q16JVSNIQ_1_1"
+			(symbol "W25Q128JVSIQ_1_1"
 				(rectangle
 					(start -8.89 2.54)
 					(end 8.89 -15.24)
@@ -4208,7 +4208,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "klein-star-eins:+3V3"
+		(symbol "klein-star-ein:+3V3"
 			(power global)
 			(pin_names
 				(offset 0)
@@ -4344,7 +4344,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "klein-star-eins:+5V"
+		(symbol "klein-star-ein:+5V"
 			(power global)
 			(pin_names
 				(offset 0)
@@ -4480,7 +4480,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "klein-star-eins:AP61300"
+		(symbol "klein-star-ein:AP61300"
 			(pin_names
 				(offset 1.016)
 			)
@@ -4673,7 +4673,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "klein-star-eins:GND"
+		(symbol "klein-star-ein:GND"
 			(power global)
 			(pin_names
 				(offset 0)
@@ -4785,7 +4785,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "klein-star-eins:RP2040"
+		(symbol "klein-star-ein:RP2040"
 			(pin_names
 				(offset 1.016)
 			)
@@ -5902,7 +5902,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "klein-star-eins:SWD_1x3"
+		(symbol "klein-star-ein:SWD_1x3"
 			(pin_names
 				(offset 1.016)
 			)
@@ -6041,7 +6041,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "klein-star-eins:SW_Push"
+		(symbol "klein-star-ein:SW_Push"
 			(pin_names
 				(offset 1.016)
 			)
@@ -6162,7 +6162,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "klein-star-eins:USBLC6"
+		(symbol "klein-star-ein:USBLC6"
 			(pin_names
 				(offset 1.016)
 			)
@@ -6357,7 +6357,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "klein-star-eins:USB_C_16P"
+		(symbol "klein-star-ein:USB_C_16P"
 			(pin_names
 				(offset 1.016)
 			)
@@ -9570,7 +9570,7 @@
 			(uuid "68609b3d-4201-43dd-892b-1f7bd7fbf1d1")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "R21")
 					(unit 1)
@@ -9772,7 +9772,7 @@
 			(uuid "0ee9120e-a21e-4a89-b855-8c451be7d557")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "C147")
 					(unit 1)
@@ -9781,7 +9781,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 275.59 36.83 0)
 		(unit 1)
 		(body_style 1)
@@ -9848,7 +9848,7 @@
 			(uuid "a7cd6b86-3d11-47df-a5bc-40e274d92fde")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0131")
 					(unit 1)
@@ -10037,7 +10037,7 @@
 			(uuid "70d35ac2-b063-4a03-b171-48ae6b698bf6")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "R20")
 					(unit 1)
@@ -10046,7 +10046,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 118.11 67.31 0)
 		(unit 1)
 		(body_style 1)
@@ -10113,7 +10113,7 @@
 			(uuid "a654754c-df01-4d17-9221-da102692f1a1")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0242")
 					(unit 1)
@@ -10122,7 +10122,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 99.06 97.79 0)
 		(unit 1)
 		(body_style 1)
@@ -10189,7 +10189,7 @@
 			(uuid "d7737b89-4b25-43d4-99f0-4f2758d9baaa")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0154")
 					(unit 1)
@@ -10379,7 +10379,7 @@
 			(uuid "6aded252-a553-4033-84ef-ca2f7779e594")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "R46")
 					(unit 1)
@@ -10570,7 +10570,7 @@
 			(uuid "179f7c6a-86e3-4e77-a415-c32be06b8653")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "R24")
 					(unit 1)
@@ -10579,7 +10579,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 106.68 118.11 0)
 		(unit 1)
 		(body_style 1)
@@ -10646,7 +10646,7 @@
 			(uuid "734ecbe1-552b-41a6-ac71-7b01bf06c82a")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0163")
 					(unit 1)
@@ -10655,7 +10655,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 251.46 127 90)
 		(unit 1)
 		(body_style 1)
@@ -10722,7 +10722,7 @@
 			(uuid "5503b02a-6cdd-42c8-bc28-61469d076cdf")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0138")
 					(unit 1)
@@ -10924,7 +10924,7 @@
 			(uuid "d99f50e6-558f-41b3-9713-56c84f69339a")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "C143")
 					(unit 1)
@@ -10933,7 +10933,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:+3V3")
+		(lib_id "klein-star-ein:+3V3")
 		(at 199.39 54.61 270)
 		(unit 1)
 		(body_style 1)
@@ -11000,7 +11000,7 @@
 			(uuid "8b271cd7-4094-49f2-8330-6c7e35341a24")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0135")
 					(unit 1)
@@ -11202,7 +11202,7 @@
 			(uuid "8e099d8c-2426-49c5-8cde-c13c739f5a8f")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "C141")
 					(unit 1)
@@ -11211,7 +11211,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 110.49 67.31 0)
 		(unit 1)
 		(body_style 1)
@@ -11278,7 +11278,7 @@
 			(uuid "d3e3d5f1-034e-4b54-80c8-90390be570f6")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0241")
 					(unit 1)
@@ -11480,7 +11480,7 @@
 			(uuid "3404243a-2873-4a7e-a015-da9f8664049d")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "C183")
 					(unit 1)
@@ -11489,7 +11489,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 205.74 31.75 270)
 		(unit 1)
 		(body_style 1)
@@ -11556,7 +11556,7 @@
 			(uuid "d5db505a-303f-4805-b3d6-558060825d76")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0126")
 					(unit 1)
@@ -11565,7 +11565,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:AP61300")
+		(lib_id "klein-star-ein:AP61300")
 		(at 69.85 62.23 0)
 		(unit 1)
 		(body_style 1)
@@ -11646,7 +11646,7 @@
 			(uuid "abdd74e0-850b-40f8-9dc0-ac5a81b776aa")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "U13")
 					(unit 1)
@@ -11655,7 +11655,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:SW_Push")
+		(lib_id "klein-star-ein:SW_Push")
 		(at 236.22 127 0)
 		(unit 1)
 		(body_style 1)
@@ -11724,7 +11724,7 @@
 			(uuid "c91b82dd-22d4-41a6-a2b7-3f0f44b494ef")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "SW3")
 					(unit 1)
@@ -11733,7 +11733,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:RP2040")
+		(lib_id "klein-star-ein:RP2040")
 		(at 147.32 138.43 0)
 		(unit 1)
 		(body_style 1)
@@ -11967,7 +11967,7 @@
 			(uuid "e454f863-9f10-4ae2-a8b3-857c77ce9901")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "U6")
 					(unit 1)
@@ -12238,7 +12238,7 @@
 			(uuid "0c29d3fc-c4a6-4b04-b6f6-36eaf194f18f")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "Y2")
 					(unit 1)
@@ -12247,7 +12247,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 93.98 118.11 0)
 		(unit 1)
 		(body_style 1)
@@ -12314,7 +12314,7 @@
 			(uuid "de16187b-2e7e-4207-bdcc-1d16177e99f4")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0161")
 					(unit 1)
@@ -12516,7 +12516,7 @@
 			(uuid "92bd2ad1-40f8-4342-a28f-750b7b16c118")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "C181")
 					(unit 1)
@@ -12706,7 +12706,7 @@
 			(uuid "d18e9210-9830-444e-a5de-2f77182c3a09")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "R26")
 					(unit 1)
@@ -12715,7 +12715,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:+3V3")
+		(lib_id "klein-star-ein:+3V3")
 		(at 85.09 62.23 270)
 		(unit 1)
 		(body_style 1)
@@ -12782,7 +12782,7 @@
 			(uuid "078719f5-8f10-421d-9a27-87667287c0e1")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0239")
 					(unit 1)
@@ -12984,7 +12984,7 @@
 			(uuid "944deaf6-cfd6-4129-b6fa-d45d763124d3")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "C151")
 					(unit 1)
@@ -12993,7 +12993,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:+5V")
+		(lib_id "klein-star-ein:+5V")
 		(at 33.02 54.61 0)
 		(unit 1)
 		(body_style 1)
@@ -13060,7 +13060,7 @@
 			(uuid "dbb11013-3821-4c1e-9adf-8d7d24ae73be")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0231")
 					(unit 1)
@@ -13069,7 +13069,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 124.46 115.57 270)
 		(unit 1)
 		(body_style 1)
@@ -13136,7 +13136,7 @@
 			(uuid "33d12b82-7f1c-42aa-b276-1bbd16de9cae")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0124")
 					(unit 1)
@@ -13145,7 +13145,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Winbond_Flash:W25Q16JVSNIQ")
+		(lib_id "Winbond_Flash:W25Q128JVSIQ")
 		(at 182.88 54.61 0)
 		(unit 1)
 		(body_style 1)
@@ -13165,7 +13165,7 @@
 				)
 			)
 		)
-		(property "Value" "W25Q16JVSNIQ"
+		(property "Value" "W25Q128JVSIQ"
 			(at 182.88 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13175,7 +13175,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Winbond_Packages:SOIC-8-150mil_Winbond_SN"
+		(property "Footprint" "Winbond_Packages:SOIC-8-208mil_Winbond_SS"
 			(at 182.88 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -13186,7 +13186,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q16JV%20SPI%20RevI%2012242024%20Plus.pdf"
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q128JV%20RevH%2003102021%20Plus.pdf"
 			(at 182.88 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -13197,7 +13197,7 @@
 				)
 			)
 		)
-		(property "Description" "16 Mbit QSPI NOR flash, 2.7-3.6 V, SOIC-8 150mil, Quad enabled at factory (QE=1)"
+		(property "Description" "128 Mbit QSPI NOR flash, 2.7-3.6 V, SOIC-8 208mil, Quad enabled at factory (QE=1)"
 			(at 182.88 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -13208,8 +13208,8 @@
 				)
 			)
 		)
-		(property "Spec" "16 Mbit 3.3V SOIC-8 150mil"
-			(at 182.88 54.61 0)
+		(property "Spec" "128 Mbit 3.3V SOIC-8 208mil"
+			(at 182.88 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13230,7 +13230,7 @@
 				)
 			)
 		)
-		(property "MPN" "W25Q16JVSNIQ"
+		(property "MPN" "W25Q128JVSIQ"
 			(at 182.88 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -13263,7 +13263,7 @@
 				)
 			)
 		)
-		(property "Capacity" "16 Mbit (2 MB)"
+		(property "Capacity" "128 Mbit (16 MB)"
 			(at 182.88 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -13296,7 +13296,7 @@
 				)
 			)
 		)
-		(property "Package" "SOIC-8 150mil"
+		(property "Package" "SOIC-8 208mil"
 			(at 182.88 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -13329,7 +13329,7 @@
 				)
 			)
 		)
-		(property "Series" "W25Q16JV"
+		(property "Series" "W25Q128JV"
 			(at 182.88 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -13365,7 +13365,7 @@
 			(uuid "6b43d71b-c09d-4610-9771-e838c8509f6f")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "U7")
 					(unit 1)
@@ -13374,7 +13374,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 105.41 97.79 0)
 		(unit 1)
 		(body_style 1)
@@ -13441,7 +13441,7 @@
 			(uuid "32d755b6-8f9e-47a6-8b87-edd15bfa8cd1")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0156")
 					(unit 1)
@@ -13643,7 +13643,7 @@
 			(uuid "804c2981-7873-41ad-bfcd-1f57effce5ce")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "C153")
 					(unit 1)
@@ -13652,7 +13652,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 97.79 74.93 0)
 		(unit 1)
 		(body_style 1)
@@ -13719,7 +13719,7 @@
 			(uuid "c666db17-9edf-441e-851b-67443ad25674")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0240")
 					(unit 1)
@@ -13728,7 +13728,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 54.61 67.31 270)
 		(unit 1)
 		(body_style 1)
@@ -13795,7 +13795,7 @@
 			(uuid "69966178-b0c8-41d3-80d8-67ef278d8f2c")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0229")
 					(unit 1)
@@ -13985,7 +13985,7 @@
 			(uuid "ea32d077-c28e-44bd-83ed-77c92b5a07a9")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "R45")
 					(unit 1)
@@ -14187,7 +14187,7 @@
 			(uuid "14147192-92c8-41e8-a50c-f51183121dec")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "C180")
 					(unit 1)
@@ -14196,7 +14196,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 109.22 161.29 90)
 		(unit 1)
 		(body_style 1)
@@ -14263,7 +14263,7 @@
 			(uuid "ee7c1bd8-da7e-5802-9dc3-92de6147e066")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR9001")
 					(unit 1)
@@ -14465,7 +14465,7 @@
 			(uuid "8374a9c8-9177-44e6-ab29-fc02a96e829a")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "C154")
 					(unit 1)
@@ -14474,7 +14474,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 86.36 97.79 0)
 		(unit 1)
 		(body_style 1)
@@ -14541,7 +14541,7 @@
 			(uuid "e62fb838-27f0-4663-b070-212512f46938")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0150")
 					(unit 1)
@@ -14743,7 +14743,7 @@
 			(uuid "26701b9b-8a67-41e5-a29c-28b854827998")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "C146")
 					(unit 1)
@@ -14945,7 +14945,7 @@
 			(uuid "2b6dab48-ea80-4cc4-b150-34b05d0ff098")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "C145")
 					(unit 1)
@@ -14954,7 +14954,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:SW_Push")
+		(lib_id "klein-star-ein:SW_Push")
 		(at 236.22 115.57 0)
 		(unit 1)
 		(body_style 1)
@@ -15023,7 +15023,7 @@
 			(uuid "8bb640eb-9a90-4457-b3a1-ceb4d6bb79f0")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "SW2")
 					(unit 1)
@@ -15032,7 +15032,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:+3V3")
+		(lib_id "klein-star-ein:+3V3")
 		(at 125.73 57.15 0)
 		(unit 1)
 		(body_style 1)
@@ -15099,7 +15099,7 @@
 			(uuid "9cfdbe9d-38c8-4be1-ad15-4b3b17e2780d")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0243")
 					(unit 1)
@@ -15301,7 +15301,7 @@
 			(uuid "70a90e9b-aca3-4543-9827-7668bc7773fd")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "C148")
 					(unit 1)
@@ -15310,7 +15310,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 109.22 166.37 90)
 		(unit 1)
 		(body_style 1)
@@ -15377,7 +15377,7 @@
 			(uuid "49b9fee9-bc51-42ad-a04d-16a692f2d367")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0139")
 					(unit 1)
@@ -15386,7 +15386,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 33.02 68.58 0)
 		(unit 1)
 		(body_style 1)
@@ -15453,7 +15453,7 @@
 			(uuid "b93f68dd-2cf2-4f15-8ef8-6a0dcee4ac99")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0233")
 					(unit 1)
@@ -15644,7 +15644,7 @@
 			(uuid "bbef3ea1-3381-4adf-aaaf-a07b30879946")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "R23")
 					(unit 1)
@@ -15653,7 +15653,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:+5V")
+		(lib_id "klein-star-ein:+5V")
 		(at 208.28 26.67 90)
 		(unit 1)
 		(body_style 1)
@@ -15720,7 +15720,7 @@
 			(uuid "bd22e1ec-e48c-4f14-891a-58446ad77557")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0125")
 					(unit 1)
@@ -15729,7 +15729,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 92.71 97.79 0)
 		(unit 1)
 		(body_style 1)
@@ -15796,7 +15796,7 @@
 			(uuid "521ab030-c4d7-471d-a4f1-e0a9ac78650e")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0152")
 					(unit 1)
@@ -15985,7 +15985,7 @@
 			(uuid "fdb35d0c-c4a5-4eb8-b002-a0d8a3b4b099")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "R25")
 					(unit 1)
@@ -15994,7 +15994,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:SWD_1x3")
+		(lib_id "klein-star-ein:SWD_1x3")
 		(at 102.87 148.59 0)
 		(mirror y)
 		(unit 1)
@@ -16067,7 +16067,7 @@
 			(uuid "6b4a54ff-4528-41ea-833f-32f7a8b7dbf7")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "J3")
 					(unit 1)
@@ -16076,7 +16076,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 118.11 97.79 0)
 		(unit 1)
 		(body_style 1)
@@ -16143,7 +16143,7 @@
 			(uuid "9ee09b91-cd8f-4d02-a43b-c99e2b6cd05a")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0160")
 					(unit 1)
@@ -16152,7 +16152,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:USBLC6")
+		(lib_id "klein-star-ein:USBLC6")
 		(at 262.89 29.21 0)
 		(unit 1)
 		(body_style 1)
@@ -16233,7 +16233,7 @@
 			(uuid "de6dbdc7-a9d7-4790-b70c-a76bb614d1fa")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "U8")
 					(unit 1)
@@ -16435,7 +16435,7 @@
 			(uuid "9ef90ccb-55c5-42f0-897d-1968ac6e3b74")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "C149")
 					(unit 1)
@@ -16444,7 +16444,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 199.39 67.31 90)
 		(unit 1)
 		(body_style 1)
@@ -16511,7 +16511,7 @@
 			(uuid "3f1fa7b7-d49d-49d2-a70a-368e22bbbdeb")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0134")
 					(unit 1)
@@ -16713,7 +16713,7 @@
 			(uuid "79792b10-91be-45a5-9f20-db6c4b08cc64")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "C150")
 					(unit 1)
@@ -16915,7 +16915,7 @@
 			(uuid "b44f14d9-7d80-4d1e-9d67-e27ae51dc41b")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "C144")
 					(unit 1)
@@ -16924,7 +16924,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 121.92 181.61 0)
 		(unit 1)
 		(body_style 1)
@@ -16991,7 +16991,7 @@
 			(uuid "46e9057e-b37b-4061-a780-1de80a399a95")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0141")
 					(unit 1)
@@ -17000,7 +17000,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:USB_C_16P")
+		(lib_id "klein-star-ein:USB_C_16P")
 		(at 226.06 34.29 0)
 		(unit 1)
 		(body_style 1)
@@ -17114,7 +17114,7 @@
 			(uuid "4069b276-0a3b-4a75-8738-84b8ab1ea62d")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "J2")
 					(unit 1)
@@ -17336,7 +17336,7 @@
 			(uuid "7536112f-4f90-43bf-bc18-97fe89297d51")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "L5")
 					(unit 1)
@@ -17345,7 +17345,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 124.46 113.03 270)
 		(unit 1)
 		(body_style 1)
@@ -17412,7 +17412,7 @@
 			(uuid "83743432-6c32-4d6d-9692-889b35621ca0")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0123")
 					(unit 1)
@@ -17603,7 +17603,7 @@
 			(uuid "b3f8c754-dd02-49dc-8b6d-1a49beda849e")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "R48")
 					(unit 1)
@@ -17612,7 +17612,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 111.76 97.79 0)
 		(unit 1)
 		(body_style 1)
@@ -17679,7 +17679,7 @@
 			(uuid "7c5a8260-b138-4ca7-ac8a-be45517f9cab")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0158")
 					(unit 1)
@@ -17688,7 +17688,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 100.33 118.11 0)
 		(unit 1)
 		(body_style 1)
@@ -17755,7 +17755,7 @@
 			(uuid "775aa462-8027-4742-8fed-c98f4bd2032e")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0162")
 					(unit 1)
@@ -17764,7 +17764,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:+3V3")
+		(lib_id "klein-star-ein:+3V3")
 		(at 205.74 127 90)
 		(unit 1)
 		(body_style 1)
@@ -17831,7 +17831,7 @@
 			(uuid "7f82199e-f291-4b0a-8b12-ac8d287588f3")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0137")
 					(unit 1)
@@ -17840,7 +17840,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 90.17 148.59 270)
 		(mirror x)
 		(unit 1)
@@ -17908,7 +17908,7 @@
 			(uuid "976f4202-77e4-4b86-bc45-8b9372e86d33")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0142")
 					(unit 1)
@@ -18099,7 +18099,7 @@
 			(uuid "bc025d96-d6b8-4ee2-8162-13fef9c18fa5")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "R47")
 					(unit 1)
@@ -18288,7 +18288,7 @@
 			(uuid "2288eede-9d21-4322-a7de-f2758daf8f5f")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "R19")
 					(unit 1)
@@ -18297,7 +18297,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 40.64 68.58 0)
 		(unit 1)
 		(body_style 1)
@@ -18364,7 +18364,7 @@
 			(uuid "a87c2695-4583-45d4-a308-9af04af4e30c")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0237")
 					(unit 1)
@@ -18373,7 +18373,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 91.44 181.61 0)
 		(unit 1)
 		(body_style 1)
@@ -18440,7 +18440,7 @@
 			(uuid "47900cea-49b7-4ea4-96b4-b9f12d6cfdcc")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0140")
 					(unit 1)
@@ -18449,7 +18449,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 67.31 97.79 0)
 		(unit 1)
 		(body_style 1)
@@ -18516,7 +18516,7 @@
 			(uuid "67028535-4fda-4bb9-b735-fb8b3f2ba6e6")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0144")
 					(unit 1)
@@ -18718,7 +18718,7 @@
 			(uuid "c451eba3-dc70-4cf5-9b98-cd7ed69c353e")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "C142")
 					(unit 1)
@@ -18727,7 +18727,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 73.66 97.79 0)
 		(unit 1)
 		(body_style 1)
@@ -18794,7 +18794,7 @@
 			(uuid "e4cb447c-1c4e-4c49-b445-99619b8e4c26")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0146")
 					(unit 1)
@@ -18996,7 +18996,7 @@
 			(uuid "c0da9185-d55e-4631-8f1f-efae6d184b55")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "C152")
 					(unit 1)
@@ -19005,7 +19005,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 205.74 36.83 270)
 		(unit 1)
 		(body_style 1)
@@ -19072,7 +19072,7 @@
 			(uuid "1d9bccfa-6c87-49ea-8cc4-657f6e4a7eb9")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0127")
 					(unit 1)
@@ -19081,7 +19081,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:+5V")
+		(lib_id "klein-star-ein:+5V")
 		(at 275.59 24.13 0)
 		(unit 1)
 		(body_style 1)
@@ -19148,7 +19148,7 @@
 			(uuid "acae7c25-51a7-46bb-9e30-60d57a4702b5")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0130")
 					(unit 1)
@@ -19338,7 +19338,7 @@
 			(uuid "4178e95c-6b91-403d-88df-161ccc61cc8a")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "R22")
 					(unit 1)
@@ -19540,7 +19540,7 @@
 			(uuid "072c5eda-012e-42e9-add0-ebd56705ad1f")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "C182")
 					(unit 1)
@@ -19742,7 +19742,7 @@
 			(uuid "30935e57-1c68-4fcd-a4f1-cef2727fa571")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "C140")
 					(unit 1)
@@ -19751,7 +19751,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 243.84 39.37 90)
 		(unit 1)
 		(body_style 1)
@@ -19818,7 +19818,7 @@
 			(uuid "95c051bb-e30c-401f-8fce-4e137fc8cd54")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0128")
 					(unit 1)
@@ -20008,7 +20008,7 @@
 			(uuid "caadb5d9-9f6f-4a8f-9bb1-9a77f438d3e0")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "R44")
 					(unit 1)
@@ -20017,7 +20017,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 251.46 115.57 90)
 		(unit 1)
 		(body_style 1)
@@ -20084,7 +20084,7 @@
 			(uuid "a90a0fb7-8ff0-44c0-b333-bd840799e2bd")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0136")
 					(unit 1)
@@ -20093,7 +20093,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 80.01 97.79 0)
 		(unit 1)
 		(body_style 1)
@@ -20160,7 +20160,7 @@
 			(uuid "784ac512-e69d-4761-a26a-bf12a8ddee1a")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0148")
 					(unit 1)
@@ -20169,7 +20169,7 @@
 		)
 	)
 	(symbol
-		(lib_id "klein-star-eins:GND")
+		(lib_id "klein-star-ein:GND")
 		(at 243.84 41.91 90)
 		(unit 1)
 		(body_style 1)
@@ -20236,7 +20236,7 @@
 			(uuid "e2932176-9ba5-4a7d-bc1a-22c85b6e2d54")
 		)
 		(instances
-			(project "klein-star-eins"
+			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/79654810-17ab-54a3-b75d-5769ba023ec4"
 					(reference "#PWR0129")
 					(unit 1)

@@ -10,4 +10,7 @@
   (lib (name "Winbond_Flash")(type "KiCad")(uri "${GIGALIB_DIR}/parts/flash/winbond/symbols/Winbond_Flash.kicad_sym")(options "")(descr "gigalib"))
   (lib (name "Abracon_Crystals")(type "KiCad")(uri "${GIGALIB_DIR}/parts/crystals/abracon/symbols/Abracon_Crystals.kicad_sym")(options "")(descr "gigalib"))
   (lib (name "Abracon_Oscillators")(type "KiCad")(uri "${GIGALIB_DIR}/parts/oscillators/abracon/symbols/Abracon_Oscillators.kicad_sym")(options "")(descr "gigalib"))
+  (lib (name "TI_VTT")(type "KiCad")(uri "${GIGALIB_DIR}/parts/vtt/ti/symbols/TI_VTT.kicad_sym")(options "")(descr "gigalib"))
+  (lib (name "Micron_DDR3")(type "KiCad")(uri "${GIGALIB_DIR}/parts/sdram/micron/symbols/Micron_DDR3.kicad_sym")(options "")(descr "gigalib"))
+  (lib (name "Panasonic_AluCaps")(type "KiCad")(uri "${GIGALIB_DIR}/parts/electrolytic/panasonic/symbols/Panasonic_AluCaps.kicad_sym")(options "")(descr "gigalib"))
 )

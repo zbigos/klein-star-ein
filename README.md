@@ -26,22 +26,21 @@ The library tables are in the project, so there are no libraries to add by hand.
 
 ## Parts that are not in gigalib
 
-All capacitors, resistors and inductors, the flash chips of the FPGA and the RP2040 (U4, U7, the same W25Q128JV), the RP2040's crystal (Y2) and the clock (X1) come from gigalib. These don't:
+All capacitors, resistors and inductors, the DDR3L chips (U2, U3) and their VTT regulator (U5), the flash chips of the FPGA and the RP2040 (U14, U7, the same W25Q128JV), the RP2040's crystal (Y2) and the clock (X1) come from gigalib. These don't:
 
 | Ref | Part | Symbol | Footprint |
 |---|---|---|---|
 | U1 | XC7A100T-2FGG484I | project | KiCad |
-| U2, U3 | MT41K512M8DA-107:P | project | project |
-| U5 | TPS51200DRCR | project | KiCad |
 | U6 | RP2040 | project | KiCad |
 | U8 | USBLC6-2SC6 | project | KiCad |
 | U9 | MAX20408AFOE/VY+ | project | project |
 | U10 to U13 | AP61300Z6-7 | project | KiCad |
 | RN1 to RN7 | YC124-JR-0739RL | project | KiCad |
-| J1, J3 | JTAG and SWD headers | project | KiCad |
+| J3 | SWD header, 1x3, 2.54 mm | project | KiCad |
+| J6 | JTAG header, 2x7, 2.54 mm | KiCad | KiCad |
 | J2 | USB4105-GF-A | project | KiCad |
 | J4, J5, J7 | 2x6 sockets, 2.54 mm | KiCad | KiCad |
-| SW1 to SW3 | TL3342, PTS810 buttons | project | KiCad |
+| SW2 to SW4 | PTS810 buttons | project | KiCad |
 | H1 to H4 | M3 mounting holes | KiCad | KiCad |
 
 "project" is `hw/klein-star-ein.kicad_sym` and `hw/klein-star-ein.pretty`.

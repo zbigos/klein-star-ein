@@ -11380,17 +11380,6 @@
 		)
 		(uuid "4a7637eb-c178-543e-9ba9-75917d36b799")
 	)
-	(text "100n at flash VCC"
-		(exclude_from_sim no)
-		(at 182.88 66.04 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "50a45f98-8636-5bff-b73d-dd0e74ad1f31")
-	)
 	(text "PROGRAM_B: pull-up + reset button"
 		(exclude_from_sim no)
 		(at 103.76 105.38 0)
@@ -11490,6 +11479,18 @@
 		)
 		(uuid "f707eaf0-5550-5209-9e44-7520c3c3b1ef")
 	)
+	(junction
+		(at 156.21 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4810e994-605e-4185-aad3-423ef1f56cb7")
+	)
+	(junction
+		(at 156.21 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "783eca1c-12f4-403f-a376-ab7fb9a4cc86")
+	)
 	(no_connect
 		(at 38.1 96.52)
 		(uuid "00f7c5b3-e5b0-599e-ba97-45481f15ceb6")
@@ -11505,16 +11506,6 @@
 	(no_connect
 		(at 38.1 101.6)
 		(uuid "ceb288bb-d8b9-5433-8046-185615964ea7")
-	)
-	(wire
-		(pts
-			(xy 111.76 123.19) (xy 111.76 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "061f5ca7-021a-55ab-a031-6a1326ef2a0e")
 	)
 	(wire
 		(pts
@@ -11538,7 +11529,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 123.19) (xy 111.76 125.73)
+			(xy 111.76 121.92) (xy 111.76 125.73)
 		)
 		(stroke
 			(width 0)
@@ -11555,16 +11546,6 @@
 			(type default)
 		)
 		(uuid "0f2f0b46-58c9-5039-be91-e522a09809a2")
-	)
-	(wire
-		(pts
-			(xy 187.96 81.28) (xy 187.96 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "13a90249-e08a-553c-bd00-c294f76a4883")
 	)
 	(wire
 		(pts
@@ -11628,6 +11609,16 @@
 	)
 	(wire
 		(pts
+			(xy 156.21 73.66) (xy 156.21 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37a6059a-eeb8-4f51-87d2-4fe31ac306eb")
+	)
+	(wire
+		(pts
 			(xy 38.1 76.2) (xy 33.02 76.2)
 		)
 		(stroke
@@ -11638,7 +11629,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 41.91) (xy 111.76 44.45)
+			(xy 111.76 40.64) (xy 111.76 44.45)
 		)
 		(stroke
 			(width 0)
@@ -11668,17 +11659,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 34.29) (xy 111.76 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4116ead4-be14-5d62-bdae-f3ab1e1300e4")
-	)
-	(wire
-		(pts
-			(xy 129.54 41.91) (xy 129.54 44.45)
+			(xy 129.54 40.64) (xy 129.54 44.45)
 		)
 		(stroke
 			(width 0)
@@ -11718,6 +11699,16 @@
 	)
 	(wire
 		(pts
+			(xy 156.21 86.36) (xy 158.75 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4dadd90d-a876-4e20-a916-c986211a9e82")
+	)
+	(wire
+		(pts
 			(xy 162.56 119.38) (xy 167.64 119.38)
 		)
 		(stroke
@@ -11738,7 +11729,17 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 115.57) (xy 111.76 116.84)
+			(xy 156.21 73.66) (xy 158.75 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b232254-5b0a-476a-ab6a-0ef230deb70d")
+	)
+	(wire
+		(pts
+			(xy 111.76 113.03) (xy 111.76 116.84)
 		)
 		(stroke
 			(width 0)
@@ -11758,16 +11759,6 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 41.91) (xy 111.76 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "674da0ab-0115-526b-857b-f71a796792fc")
-	)
-	(wire
-		(pts
 			(xy 68.58 40.64) (xy 71.12 40.64)
 		)
 		(stroke
@@ -11778,27 +11769,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 34.29) (xy 147.32 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6d43d1bb-4fa2-51b6-a8ca-68a2fc880ffc")
-	)
-	(wire
-		(pts
-			(xy 147.32 41.91) (xy 147.32 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "71d5edb3-0aa4-5ee6-b805-1b95985a2064")
-	)
-	(wire
-		(pts
-			(xy 153.67 73.66) (xy 158.75 73.66)
+			(xy 153.67 73.66) (xy 156.21 73.66)
 		)
 		(stroke
 			(width 0)
@@ -11818,7 +11789,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 86.36) (xy 158.75 86.36)
+			(xy 153.67 86.36) (xy 156.21 86.36)
 		)
 		(stroke
 			(width 0)
@@ -11835,16 +11806,6 @@
 			(type default)
 		)
 		(uuid "8d3442e1-38ba-5d76-a56f-e85bdb830e98")
-	)
-	(wire
-		(pts
-			(xy 129.54 34.29) (xy 129.54 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8daaf47c-9e56-5b11-b15b-482689ecd1d5")
 	)
 	(wire
 		(pts
@@ -11868,7 +11829,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 34.29) (xy 147.32 31.75)
+			(xy 147.32 31.75) (xy 147.32 35.56)
 		)
 		(stroke
 			(width 0)
@@ -11898,7 +11859,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 34.29) (xy 111.76 35.56)
+			(xy 111.76 31.75) (xy 111.76 35.56)
 		)
 		(stroke
 			(width 0)
@@ -11928,13 +11889,13 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 76.2) (xy 187.96 73.66)
+			(xy 156.21 82.55) (xy 156.21 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b0725a43-1029-5489-95d0-a05240d83e1b")
+		(uuid "af0f8794-5680-4390-9d32-0c9008500137")
 	)
 	(wire
 		(pts
@@ -11978,7 +11939,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 41.91) (xy 147.32 40.64)
+			(xy 147.32 40.64) (xy 147.32 44.45)
 		)
 		(stroke
 			(width 0)
@@ -12005,16 +11966,6 @@
 			(type default)
 		)
 		(uuid "b8b6abb9-2334-5390-9d9c-741cf89c769a")
-	)
-	(wire
-		(pts
-			(xy 129.54 41.91) (xy 129.54 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b9a6d76b-bcd9-5579-b907-1468c56a17d2")
 	)
 	(wire
 		(pts
@@ -12068,17 +12019,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 115.57) (xy 111.76 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fb005622-b3d2-5dc7-ab49-b16209c96dea")
-	)
-	(wire
-		(pts
-			(xy 129.54 34.29) (xy 129.54 35.56)
+			(xy 129.54 31.75) (xy 129.54 35.56)
 		)
 		(stroke
 			(width 0)
@@ -13331,235 +13272,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Winbond_Flash:W25Q128JVSIQ")
-		(at 142.24 73.66 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4b2cb597-48a9-5279-abe4-2875fefbfd6e")
-		(property "Reference" "U4"
-			(at 142.24 68.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "W25Q128JVSIQ"
-			(at 142.24 91.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Winbond_Packages:SOIC-8-208mil_Winbond_SS"
-			(at 142.24 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q128JV%20RevH%2003102021%20Plus.pdf"
-			(at 142.24 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "128 Mbit QSPI NOR flash, 2.7-3.6 V, SOIC-8 208mil, Quad enabled at factory (QE=1)"
-			(at 142.24 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Spec" "128 Mbit 3.3V SOIC-8 208mil"
-			(at 142.24 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Winbond"
-			(at 142.24 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "W25Q128JVSIQ"
-			(at 142.24 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Function" "QSPI NOR flash"
-			(at 142.24 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC"
-			(at 142.24 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Capacity" "128 Mbit (16 MB)"
-			(at 142.24 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Vin min" "2.7 V"
-			(at 142.24 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Vin max" "3.6 V"
-			(at 142.24 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "SOIC-8 208mil"
-			(at 142.24 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Quad enable" "Quad enabled at factory (QE=1)"
-			(at 142.24 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Operating temperature" "-40 to +85 C"
-			(at 142.24 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Series" "W25Q128JV"
-			(at 142.24 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "0ccf78cc-f183-4c57-b616-53ba5cb25c50")
-		)
-		(pin "1"
-			(uuid "7785a2ae-c321-485e-81af-d5edc389c102")
-		)
-		(pin "3"
-			(uuid "3a4d20ba-c727-4dcf-b2fd-208c75fcb353")
-		)
-		(pin "4"
-			(uuid "a9c75316-ee3d-466e-b59e-a7da9c1c0504")
-		)
-		(pin "5"
-			(uuid "692f2b36-eb92-4ce2-94ff-605e846f7d8e")
-		)
-		(pin "7"
-			(uuid "bd5f6f19-ad6f-4ea1-aaab-7efc22e2775c")
-		)
-		(pin "6"
-			(uuid "d8d5503c-d32a-47f3-92de-bed6c4cab06a")
-		)
-		(pin "8"
-			(uuid "fb0d13d1-1e79-4610-b61d-bcf5d43d92f9")
-		)
-		(instances
-			(project "klein-star-ein"
-				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/a7483212-3328-5303-aa0e-07c5d2062cef"
-					(reference "U4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Panasonic_ERJ_0402:ERJ2RKF1001X")
 		(at 34.29 30.48 0)
 		(unit 1)
@@ -14312,6 +14024,235 @@
 			(project "klein-star-ein"
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/a7483212-3328-5303-aa0e-07c5d2062cef"
 					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Winbond_Flash:W25Q128JVSIQ")
+		(at 142.24 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "59ab6bce-043a-4d67-b8bd-bf2c9686a345")
+		(property "Reference" "U14"
+			(at 142.24 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "W25Q128JVSIQ"
+			(at 142.24 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Winbond_Packages:SOIC-8-208mil_Winbond_SS"
+			(at 142.24 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.winbond.com/resource-files/W25Q128JV%20RevH%2003102021%20Plus.pdf"
+			(at 142.24 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "128 Mbit QSPI NOR flash, 2.7-3.6 V, SOIC-8 208mil, Quad enabled at factory (QE=1)"
+			(at 142.24 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Spec" "128 Mbit 3.3V SOIC-8 208mil"
+			(at 142.24 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Winbond"
+			(at 142.24 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "W25Q128JVSIQ"
+			(at 142.24 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "QSPI NOR flash"
+			(at 142.24 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Pinout" "1:CS 2:IO1 3:IO2 4:GND 5:IO0 6:CLK 7:IO3 8:VCC"
+			(at 142.24 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Capacity" "128 Mbit (16 MB)"
+			(at 142.24 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vin min" "2.7 V"
+			(at 142.24 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vin max" "3.6 V"
+			(at 142.24 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "SOIC-8 208mil"
+			(at 142.24 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Quad enable" "Quad enabled at factory (QE=1)"
+			(at 142.24 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Operating temperature" "-40 to +85 C"
+			(at 142.24 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Series" "W25Q128JV"
+			(at 142.24 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "8"
+			(uuid "05ef619a-4fd9-400c-bf49-2ff3b64851bb")
+		)
+		(pin "4"
+			(uuid "df45c48d-be51-48c1-b28f-8631479cb974")
+		)
+		(pin "7"
+			(uuid "2b7931b4-cfec-4056-93b1-13ded42c268d")
+		)
+		(pin "5"
+			(uuid "a4549b6e-d7a8-4b78-872b-a87b316f0405")
+		)
+		(pin "3"
+			(uuid "8e41d29d-4693-47c8-a1fd-2c9afd482f25")
+		)
+		(pin "2"
+			(uuid "04fd41f6-386d-4b08-9319-cd79861d680c")
+		)
+		(pin "1"
+			(uuid "e6c2dfdb-65ca-44d0-8a6b-1b04cb561031")
+		)
+		(pin "6"
+			(uuid "7e5ccc42-92d8-4441-ad86-2046d61c9ba7")
+		)
+		(instances
+			(project "klein-star-ein"
+				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/a7483212-3328-5303-aa0e-07c5d2062cef"
+					(reference "U14")
 					(unit 1)
 				)
 			)
@@ -16605,82 +16546,6 @@
 	)
 	(symbol
 		(lib_id "klein-star-ein:GND")
-		(at 187.96 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a00e979d-88c0-54c7-b15a-b28cf4ce146e")
-		(property "Reference" "#PWR0045"
-			(at 187.96 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 187.96 88.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 187.96 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 187.96 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 187.96 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e4cf3b18-0804-4057-90f6-6ddd40a1b6d3")
-		)
-		(instances
-			(project "klein-star-ein"
-				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/a7483212-3328-5303-aa0e-07c5d2062cef"
-					(reference "#PWR0045")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "klein-star-ein:GND")
 		(at 30.48 35.56 270)
 		(unit 1)
 		(body_style 1)
@@ -17328,82 +17193,6 @@
 	)
 	(symbol
 		(lib_id "klein-star-ein:+3V3")
-		(at 187.96 73.66 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "be25cacb-c396-50b1-8548-486060823de8")
-		(property "Reference" "#PWR0044"
-			(at 187.96 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 187.96 69.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 187.96 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 187.96 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 187.96 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0d35a497-2bc4-4189-ab07-cf20ab0af709")
-		)
-		(instances
-			(project "klein-star-ein"
-				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/a7483212-3328-5303-aa0e-07c5d2062cef"
-					(reference "#PWR0044")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "klein-star-ein:+3V3")
 		(at 30.48 55.88 90)
 		(unit 1)
 		(body_style 1)
@@ -17556,7 +17345,7 @@
 	)
 	(symbol
 		(lib_id "Murata_GRM_0402:GRM155R71C104KA88D")
-		(at 187.96 78.74 270)
+		(at 156.21 80.01 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17566,7 +17355,7 @@
 		(dnp no)
 		(uuid "daa7063d-26b4-50dd-8158-0731e4523d14")
 		(property "Reference" "C2"
-			(at 190.06 78.34 90)
+			(at 158.31 79.61 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17577,7 +17366,7 @@
 			)
 		)
 		(property "Value" "GRM155R71C104KA88D"
-			(at 187.96 78.74 0)
+			(at 156.21 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17588,7 +17377,7 @@
 			)
 		)
 		(property "Footprint" "Murata_MLCC:C_Murata_0402_1005Metric_T0.5_X7R"
-			(at 187.96 78.74 0)
+			(at 156.21 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17599,7 +17388,7 @@
 			)
 		)
 		(property "Datasheet" "https://pim.murata.com/en-global/pim/details/?partNum=GRM155R71C104KA88"
-			(at 187.96 78.74 0)
+			(at 156.21 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17610,7 +17399,7 @@
 			)
 		)
 		(property "Description" "100nF ±10% 16 V X7R 0402 Murata GRM MLCC (general purpose), 1x0.5x0.5 mm"
-			(at 187.96 78.74 0)
+			(at 156.21 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17621,7 +17410,7 @@
 			)
 		)
 		(property "Spec" "100nF 16V X7R"
-			(at 187.96 78.74 0)
+			(at 156.21 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17632,7 +17421,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata"
-			(at 187.96 78.74 0)
+			(at 156.21 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17643,7 +17432,7 @@
 			)
 		)
 		(property "MPN" "GRM155R71C104KA88D"
-			(at 187.96 78.74 0)
+			(at 156.21 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17654,7 +17443,7 @@
 			)
 		)
 		(property "Capacitance" "100nF"
-			(at 190.06 79.94 90)
+			(at 158.31 81.21 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17665,7 +17454,7 @@
 			)
 		)
 		(property "Tolerance" "±10%"
-			(at 187.96 78.74 0)
+			(at 156.21 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17676,7 +17465,7 @@
 			)
 		)
 		(property "Voltage" "16 V"
-			(at 190.06 80.99 90)
+			(at 158.31 82.26 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17687,7 +17476,7 @@
 			)
 		)
 		(property "Dielectric" "X7R"
-			(at 190.06 82.04 90)
+			(at 158.31 83.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17698,7 +17487,7 @@
 			)
 		)
 		(property "Size" "0402 (1x0.5x0.5 mm)"
-			(at 187.96 78.74 0)
+			(at 156.21 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17709,7 +17498,7 @@
 			)
 		)
 		(property "Operating temperature" "-55 to 125 C"
-			(at 187.96 78.74 0)
+			(at 156.21 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17720,7 +17509,7 @@
 			)
 		)
 		(property "Series" "GRM (general purpose)"
-			(at 187.96 78.74 0)
+			(at 156.21 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17731,7 +17520,7 @@
 			)
 		)
 		(property "Applications" "Consumer equipment, Industrial Equipment, Automotive infotainment/comfort equipment, Medical equipment [GHTF A/B/C] except for implant equipment"
-			(at 187.96 78.74 0)
+			(at 156.21 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -60,3 +60,9 @@ create_clock -name clk100 -period 10.000 [get_ports clk100_p]
 ## Render
 
 Every push draws the board from above, below and at an angle. The pictures are attached to the run under Actions. Those of `master` also go to the branch [`renders`](https://github.com/zbigos/klein-star-eins/tree/renders).
+
+### Blender
+
+![The board in Blender](docs/blender/angle.jpg)
+
+Made by hand with [kicad-blender-render](https://github.com/zbigos/kicad-blender-render) on 2026-12-25, also from [above](docs/blender/top.jpg) and [below](docs/blender/bottom.jpg). Parts not placed on the board yet are left out.

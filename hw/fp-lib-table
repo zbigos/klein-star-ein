@@ -6,4 +6,5 @@
   (lib (name "Vishay_Inductors")(type "KiCad")(uri "${GIGALIB_DIR}/parts/inductors/vishay/footprints/Vishay_Inductors.pretty")(options "")(descr "gigalib"))
   (lib (name "Winbond_Packages")(type "KiCad")(uri "${GIGALIB_DIR}/parts/flash/winbond/footprints/Winbond_Packages.pretty")(options "")(descr "gigalib"))
   (lib (name "Abracon_Crystals")(type "KiCad")(uri "${GIGALIB_DIR}/parts/crystals/abracon/footprints/Abracon_Crystals.pretty")(options "")(descr "gigalib"))
+  (lib (name "Abracon_Oscillators")(type "KiCad")(uri "${GIGALIB_DIR}/parts/oscillators/abracon/footprints/Abracon_Oscillators.pretty")(options "")(descr "gigalib"))
 )

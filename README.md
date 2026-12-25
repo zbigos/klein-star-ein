@@ -26,7 +26,7 @@ The library tables are in the project, so there are no libraries to add by hand.
 
 ## Parts that are not in gigalib
 
-All capacitors, resistors and inductors, the RP2040's flash (U7) and its crystal (Y2) come from gigalib. These don't:
+All capacitors, resistors and inductors, the RP2040's flash (U7) and its crystal (Y2), and the clock (X1) come from gigalib. These don't:
 
 | Ref | Part | Symbol | Footprint |
 |---|---|---|---|
@@ -39,7 +39,6 @@ All capacitors, resistors and inductors, the RP2040's flash (U7) and its crystal
 | U9 | MAX20408AFOE/VY+ | project | project |
 | U10 to U13 | AP61300Z6-7 | project | KiCad |
 | RN1 to RN7 | YC124-JR-0739RL | project | KiCad |
-| Y1 | ECS-2520MVQ-1000-BN-TR | project | KiCad |
 | J1, J3 | JTAG and SWD headers | project | KiCad |
 | J2 | USB4105-GF-A | project | KiCad |
 | J4, J5, J7 | 2x6 sockets, 2.54 mm | KiCad | KiCad |
@@ -47,6 +46,16 @@ All capacitors, resistors and inductors, the RP2040's flash (U7) and its crystal
 | H1 to H4 | M3 mounting holes | KiCad | KiCad |
 
 "project" is `hw/klein-star-eins.kicad_sym` and `hw/klein-star-eins.pretty`.
+
+## System clock
+
+X1 is a 100 MHz LVDS oscillator on W19 (P) and W20 (N) of bank 14. The bank runs at 3.3 V, so the FPGA's own termination can't be used: R4 (100R) sits at the balls instead. In the constraints:
+
+```tcl
+set_property -dict {PACKAGE_PIN W19 IOSTANDARD LVDS_25 DIFF_TERM FALSE} [get_ports clk100_p]
+set_property -dict {PACKAGE_PIN W20 IOSTANDARD LVDS_25 DIFF_TERM FALSE} [get_ports clk100_n]
+create_clock -name clk100 -period 10.000 [get_ports clk100_p]
+```
 
 ## Render
 

@@ -10625,7 +10625,7 @@
 		)
 		(uuid "9985fb18-9237-5dfd-8f89-cb5b36e32286")
 	)
-	(text "ups during configuration (keeps DDR3 RESET# held low by its pull-down). Other pins free (3.3 V)."
+	(text "ups during configuration (keeps DDR3 RESET# held low by its pull-down). PMOD1 pins 1 and 2 are here too. Other pins free."
 		(exclude_from_sim no)
 		(at 14.7 132.04 0)
 		(effects
@@ -10646,29 +10646,6 @@
 			(justify left bottom)
 		)
 		(uuid "c1c20fd8-08f2-5638-b1a0-698a6363f9cf")
-	)
-	(text_box "DIFF_100R"
-		(exclude_from_sim no)
-		(at 179.07 42.45 0)
-		(size 9.9 2)
-		(margins 0.9 0.5 0.9 0.5)
-		(stroke
-			(width 0.3)
-			(type solid)
-			(color 0 0 194 1)
-		)
-		(fill
-			(type color)
-			(color 220 230 255 1)
-		)
-		(effects
-			(font
-				(size 1 1)
-				(color 0 0 194 1)
-			)
-			(justify left top)
-		)
-		(uuid "904129b5-e90e-5bbd-8782-bb199dca68b4")
 	)
 	(junction
 		(at 139.7 48.26)
@@ -10755,10 +10732,6 @@
 		(uuid "7d452362-64dd-5171-bd52-e5a8716e6eb5")
 	)
 	(no_connect
-		(at 35.56 86.36)
-		(uuid "87402927-e858-511b-952d-b2e1a071be98")
-	)
-	(no_connect
 		(at 35.56 71.12)
 		(uuid "88f992ad-7d9e-5cee-9b01-b79073bb899b")
 	)
@@ -10793,10 +10766,6 @@
 	(no_connect
 		(at 35.56 40.64)
 		(uuid "ca8f5853-4eeb-5221-bc26-d65560d8923a")
-	)
-	(no_connect
-		(at 35.56 88.9)
-		(uuid "cd370688-d6f9-5340-90ba-e80b9e4a7777")
 	)
 	(no_connect
 		(at 35.56 45.72)
@@ -11274,56 +11243,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-	)
-	(netclass_flag ""
-		(length 1.27)
-		(shape round)
-		(at 180.34 48.26 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "619ba49f-58c5-57d9-99a4-0d1a6fa2996d")
-		(property "Netclass" "DIFF_100R"
-			(at 180.94 47.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.9 0.9)
-					(italic yes)
-				)
-				(justify left bottom)
-			)
-		)
-	)
-	(netclass_flag ""
-		(length 1.27)
-		(shape round)
-		(at 180.34 53.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9c2c8360-85c3-5530-832e-d78ab3a83037")
-		(property "Netclass" "DIFF_100R"
-			(at 180.94 52.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.9 0.9)
-					(italic yes)
-				)
-				(justify left bottom)
 			)
 		)
 	)
@@ -14035,6 +13954,72 @@
 				(path "/3696f56e-c6ca-565d-ba57-9472ae73001a/80a331dd-65fd-5de1-a8b7-4519f50cf78e"
 					(reference "#PWR0011")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 33.02 88.9) (xy 35.56 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e1a45bb-ed6d-5366-a4cc-bc014002906a")
+	)
+	(global_label "PMOD1.IO0"
+		(shape bidirectional)
+		(at 33.02 88.9 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f50fb130-0eb4-5ef4-b7b0-5940c0bd58c5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 33.02 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 33.02 86.36) (xy 35.56 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e78fb1ca-7ce8-5953-a00b-8107c15861ee")
+	)
+	(global_label "PMOD1.IO1"
+		(shape bidirectional)
+		(at 33.02 86.36 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f3670561-a958-5fb8-8340-eedd892006c6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 33.02 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)

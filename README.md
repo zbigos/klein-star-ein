@@ -45,6 +45,22 @@ All capacitors, resistors and inductors, the DDR3L chips (U2, U3) and their VTT 
 
 "project" is `hw/klein-star-ein.kicad_sym` and `hw/klein-star-ein.pretty`.
 
+## Pinout
+
+![Ball map](fpga/ballmap.png)
+
+Planned with [xilinx-ballout-tools](https://github.com/zbigos/xilinx-ballout-tools). Change `fpga/klein-star-ein.yaml`, then run the tool to get the other files again:
+
+```sh
+ballout plan klein-star-ein.yaml -o out
+```
+
+| File | Contents |
+|---|---|
+| `fpga/klein-star-ein.yaml` | the configuration: interfaces and locked balls |
+| `fpga/pins.xdc` | constraints for Vivado |
+| `fpga/pinout.csv` | every signal with its ball, bank and I/O standard |
+
 ## System clock
 
 X1 is a 100 MHz LVDS oscillator on W19 (P) and W20 (N) of bank 14. The bank runs at 3.3 V, so the FPGA's own termination can't be used: R4 (100R) sits at the balls instead. In the constraints:

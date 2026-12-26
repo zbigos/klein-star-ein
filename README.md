@@ -28,7 +28,7 @@ The library tables are in the project, so there are no libraries to add by hand.
 
 ## Parts that are not in gigalib
 
-All capacitors, resistors and inductors, the DDR3L chips (U2, U3) and their VTT regulator (U5), the flash chips of the FPGA and the RP2040 (U14, U7, the same W25Q128JV), the RP2040's crystal (Y2) the clock (X1), the LEDs (D1 to D8), their MOSFETs (Q1 to Q4) and the ESD diodes (D9 to D16) come from gigalib. These don't:
+All capacitors, resistors and inductors, the DDR3L chips (U2, U3) and their VTT regulator (U5), the flash chips of the FPGA and the RP2040 (U14, U7, the same W25Q128JV), the RP2040's crystal (Y2), the clock (X1), the LEDs (D1 to D8), their MOSFETs (Q1 to Q4) and the ESD diodes (D9 to D16) come from gigalib. These don't:
 
 | Ref | Part | Symbol | Footprint |
 |---|---|---|---|

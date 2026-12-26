@@ -55,9 +55,9 @@ pins: {
   "pmod3_io[0]": J20, "pmod3_io[1]": J21, "pmod3_io[2]": L19, "pmod3_io[3]": L20,
   "pmod3_io[4]": K21, "pmod3_io[5]": K22, "pmod3_io[6]": M21, "pmod3_io[7]": L21,
   # pmod4
-  "pmod4_io[0]": C18, "pmod4_io[1]": C19, "pmod4_io[2]": C22, "pmod4_io[3]": B22,
-  "pmod4_io[4]": B21, "pmod4_io[5]": A21, "pmod4_io[6]": E22, "pmod4_io[7]": D22,
-  # leds, north to south
-  "led[0]": F20, "led[1]": F21, "led[2]": G20, "led[3]": G21,
-  "led[4]": G22, "led[5]": H20, "led[6]": H22, "led[7]": J22,
+  "pmod4_io[0]": E19, "pmod4_io[1]": D19, "pmod4_io[2]": H20, "pmod4_io[3]": G20,
+  "pmod4_io[4]": G21, "pmod4_io[5]": G22, "pmod4_io[6]": J22, "pmod4_io[7]": H22,
+  # leds, west to east, above the regulators
+  "led[0]": C18, "led[1]": C19, "led[2]": A21, "led[3]": B21,
+  "led[4]": B22, "led[5]": C22, "led[6]": D22, "led[7]": E22,
 }

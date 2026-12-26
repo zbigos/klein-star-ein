@@ -18,12 +18,11 @@ The library tables are in the project, so there are no libraries to add by hand.
 | `klein-star-ein` | top sheet, power flags, mounting holes |
 | `ch0_bank34`, `ch0_bank35` | DDR3L: address and command, data and both memory chips |
 | `ddr3_term` | fly-by termination, VTT and VREF |
-| `bank13` to `bank16`, `gtp_216` | the other FPGA banks |
+| `bank13` to `bank16`, `gtp_216` | the other FPGA banks. PMOD1 and PMOD2 are on `bank13`, PMOD3 on `bank15`, PMOD4 on `bank16` |
 | `config` | configuration flash, JTAG, PROGRAM_B |
 | `power` | FPGA supply pins and decoupling |
 | `power_supply` | the four bucks and their sequencing |
 | `usb_bridge` | USB-C, RP2040 and its flash |
-| `pmod_bottom`, `pmod_right` | the four PMOD sockets and their ESD diodes |
 | `leds` | eight LEDs with MOSFETs |
 
 ## Parts that are not in gigalib
@@ -41,7 +40,7 @@ All capacitors, resistors and inductors, the DDR3L chips (U2, U3) and their VTT 
 | J3 | SWD header, 1x3, 2.54 mm | project | KiCad |
 | J6 | JTAG header, 2x7, 2.54 mm | KiCad | KiCad |
 | J2 | USB4105-GF-A | project | KiCad |
-| J4, J5, J7, J8 | PMOD sockets, 2x6, 2.54 mm | KiCad | KiCad |
+| J4, J5, J7, J8 | PMOD sockets, 2x6, 2.54 mm | project | KiCad |
 | SW2 to SW4 | PTS810 buttons | project | KiCad |
 | H1 to H4 | M3 mounting holes | KiCad | KiCad |
 

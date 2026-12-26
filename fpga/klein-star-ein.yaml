@@ -23,6 +23,7 @@ blocks:
       uart_rx: {dir: in}
   # PMODs: io[0..3] are socket pins 1 to 4, io[4..7] are pins 7 to 10.
   # Pins 1/2, 3/4, 7/8 and 9/10 are P/N pairs, and io[0] is always clock-capable.
+  # Every PMOD is within one bank.
   - {name: pmod1, kind: gpio, std: LVCMOS33, signals: {pmod1_io: 8}}    # J5, bottom edge right
   - {name: pmod2, kind: gpio, std: LVCMOS33, signals: {pmod2_io: 8}}    # J7, bottom edge left
   - {name: pmod3, kind: gpio, std: LVCMOS33, signals: {pmod3_io: 8}}    # J4, right edge, lower
@@ -46,7 +47,7 @@ pins: {
   "ddr3_dq[14]": A1, "ddr3_dq[15]": F1,
   clk100_p: W19, uart_tx: F13, uart_rx: F14,
   # pmod1
-  "pmod1_io[0]": Y18, "pmod1_io[1]": Y19, "pmod1_io[2]": Y16, "pmod1_io[3]": AA16,
+  "pmod1_io[0]": V13, "pmod1_io[1]": V14, "pmod1_io[2]": Y16, "pmod1_io[3]": AA16,
   "pmod1_io[4]": AB16, "pmod1_io[5]": AB17, "pmod1_io[6]": AA15, "pmod1_io[7]": AB15,
   # pmod2
   "pmod2_io[0]": Y11, "pmod2_io[1]": Y12, "pmod2_io[2]": AA9, "pmod2_io[3]": AB10,
@@ -55,8 +56,8 @@ pins: {
   "pmod3_io[0]": J20, "pmod3_io[1]": J21, "pmod3_io[2]": L19, "pmod3_io[3]": L20,
   "pmod3_io[4]": K21, "pmod3_io[5]": K22, "pmod3_io[6]": M21, "pmod3_io[7]": L21,
   # pmod4
-  "pmod4_io[0]": E19, "pmod4_io[1]": D19, "pmod4_io[2]": H20, "pmod4_io[3]": G20,
-  "pmod4_io[4]": G21, "pmod4_io[5]": G22, "pmod4_io[6]": J22, "pmod4_io[7]": H22,
+  "pmod4_io[0]": E19, "pmod4_io[1]": D19, "pmod4_io[2]": E21, "pmod4_io[3]": D21,
+  "pmod4_io[4]": G21, "pmod4_io[5]": G22, "pmod4_io[6]": F19, "pmod4_io[7]": F20,
   # leds, west to east, above the regulators
   "led[0]": C18, "led[1]": C19, "led[2]": A21, "led[3]": B21,
   "led[4]": B22, "led[5]": C22, "led[6]": D22, "led[7]": E22,

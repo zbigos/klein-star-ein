@@ -69,8 +69,8 @@ set_property -dict {PACKAGE_PIN F14 IOSTANDARD LVCMOS33} [get_ports {uart_rx}]
 set_property -dict {PACKAGE_PIN F13 IOSTANDARD LVCMOS33} [get_ports {uart_tx}]
 
 # pmod1 (gpio)
-set_property -dict {PACKAGE_PIN Y18 IOSTANDARD LVCMOS33} [get_ports {pmod1_io[0]}]
-set_property -dict {PACKAGE_PIN Y19 IOSTANDARD LVCMOS33} [get_ports {pmod1_io[1]}]
+set_property -dict {PACKAGE_PIN V13 IOSTANDARD LVCMOS33} [get_ports {pmod1_io[0]}]
+set_property -dict {PACKAGE_PIN V14 IOSTANDARD LVCMOS33} [get_ports {pmod1_io[1]}]
 set_property -dict {PACKAGE_PIN Y16 IOSTANDARD LVCMOS33} [get_ports {pmod1_io[2]}]
 set_property -dict {PACKAGE_PIN AA16 IOSTANDARD LVCMOS33} [get_ports {pmod1_io[3]}]
 set_property -dict {PACKAGE_PIN AB16 IOSTANDARD LVCMOS33} [get_ports {pmod1_io[4]}]
@@ -101,12 +101,12 @@ set_property -dict {PACKAGE_PIN L21 IOSTANDARD LVCMOS33} [get_ports {pmod3_io[7]
 # pmod4 (gpio)
 set_property -dict {PACKAGE_PIN E19 IOSTANDARD LVCMOS33} [get_ports {pmod4_io[0]}]
 set_property -dict {PACKAGE_PIN D19 IOSTANDARD LVCMOS33} [get_ports {pmod4_io[1]}]
-set_property -dict {PACKAGE_PIN H20 IOSTANDARD LVCMOS33} [get_ports {pmod4_io[2]}]
-set_property -dict {PACKAGE_PIN G20 IOSTANDARD LVCMOS33} [get_ports {pmod4_io[3]}]
+set_property -dict {PACKAGE_PIN E21 IOSTANDARD LVCMOS33} [get_ports {pmod4_io[2]}]
+set_property -dict {PACKAGE_PIN D21 IOSTANDARD LVCMOS33} [get_ports {pmod4_io[3]}]
 set_property -dict {PACKAGE_PIN G21 IOSTANDARD LVCMOS33} [get_ports {pmod4_io[4]}]
 set_property -dict {PACKAGE_PIN G22 IOSTANDARD LVCMOS33} [get_ports {pmod4_io[5]}]
-set_property -dict {PACKAGE_PIN J22 IOSTANDARD LVCMOS33} [get_ports {pmod4_io[6]}]
-set_property -dict {PACKAGE_PIN H22 IOSTANDARD LVCMOS33} [get_ports {pmod4_io[7]}]
+set_property -dict {PACKAGE_PIN F19 IOSTANDARD LVCMOS33} [get_ports {pmod4_io[6]}]
+set_property -dict {PACKAGE_PIN F20 IOSTANDARD LVCMOS33} [get_ports {pmod4_io[7]}]
 
 # leds (gpio)
 set_property -dict {PACKAGE_PIN C18 IOSTANDARD LVCMOS33} [get_ports {led[0]}]

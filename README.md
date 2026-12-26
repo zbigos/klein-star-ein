@@ -27,7 +27,7 @@ The library tables are in the project, so there are no libraries to add by hand.
 
 ## Parts that are not in gigalib
 
-All capacitors, resistors and inductors, the DDR3L chips (U2, U3) and their VTT regulator (U5), the flash chips of the FPGA and the RP2040 (U14, U7, the same W25Q128JV), the RP2040's crystal (Y2), the clock (X1), the LEDs (D1 to D8), their MOSFETs (Q1 to Q4) and the ESD diodes (D9 to D16) come from gigalib. These don't:
+All capacitors, resistors and inductors, the DDR3L chips (U2, U3) and their VTT regulator (U5), the flash chips of the FPGA and the RP2040 (U14, U7, the same W25Q128JV), the RP2040's crystal (Y2), the clock (X1), the LEDs (D1 to D8), their MOSFETs (Q1 to Q4) and the ESD and TVS diodes (D9 to D20) come from gigalib. These don't:
 
 | Ref | Part | Symbol | Footprint |
 |---|---|---|---|
@@ -40,7 +40,7 @@ All capacitors, resistors and inductors, the DDR3L chips (U2, U3) and their VTT 
 | J3 | SWD header, 1x3, 2.54 mm | project | KiCad |
 | J6 | JTAG header, 2x7, 2.54 mm | KiCad | KiCad |
 | J2 | USB4105-GF-A | project | KiCad |
-| J4, J5, J7, J8 | PMOD sockets, 2x6, 2.54 mm | project | KiCad |
+| J4, J5, J7, J8 | PMOD sockets, 2x6, 2.54 mm | KiCad | KiCad |
 | SW2 to SW4 | PTS810 buttons | project | KiCad |
 | H1 to H4 | M3 mounting holes | KiCad | KiCad |
 

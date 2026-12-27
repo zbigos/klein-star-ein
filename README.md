@@ -15,18 +15,19 @@ The library tables are in the project, so there are no libraries to add by hand.
 
 | File | What is on it |
 |---|---|
-| `klein-star-ein` | top sheet, free I/O connectors |
+| `klein-star-ein` | top sheet, power flags, mounting holes |
 | `ch0_bank34`, `ch0_bank35` | DDR3L: address and command, data and both memory chips |
 | `ddr3_term` | fly-by termination, VTT and VREF |
-| `bank13` to `bank16`, `gtp_216` | the other FPGA banks |
+| `bank13` to `bank16`, `gtp_216` | the other FPGA banks. PMOD1 and PMOD2 are on `bank13`, PMOD3 on `bank15`, PMOD4 on `bank16` |
 | `config` | configuration flash, JTAG, PROGRAM_B |
 | `power` | FPGA supply pins and decoupling |
 | `power_supply` | the four bucks and their sequencing |
 | `usb_bridge` | USB-C, RP2040 and its flash |
+| `leds` | eight LEDs with MOSFETs |
 
 ## Parts that are not in gigalib
 
-All capacitors, resistors and inductors, the DDR3L chips (U2, U3) and their VTT regulator (U5), the flash chips of the FPGA and the RP2040 (U14, U7, the same W25Q128JV), the RP2040's crystal (Y2) and the clock (X1) come from gigalib. These don't:
+All capacitors, resistors and inductors, the DDR3L chips (U2, U3) and their VTT regulator (U5), the flash chips of the FPGA and the RP2040 (U14, U7, the same W25Q128JV), the FPGA's clock (X1) and the RP2040's (X2), the LEDs (D1 to D8), their MOSFETs (Q1 to Q4) and the ESD and TVS diodes (D9 to D20) come from gigalib. These don't:
 
 | Ref | Part | Symbol | Footprint |
 |---|---|---|---|
@@ -39,11 +40,27 @@ All capacitors, resistors and inductors, the DDR3L chips (U2, U3) and their VTT 
 | J3 | SWD header, 1x3, 2.54 mm | project | KiCad |
 | J6 | JTAG header, 2x7, 2.54 mm | KiCad | KiCad |
 | J2 | USB4105-GF-A | project | KiCad |
-| J4, J5, J7 | 2x6 sockets, 2.54 mm | KiCad | KiCad |
+| J4, J5, J7, J8 | PMOD sockets, 2x6, 2.54 mm | KiCad | KiCad |
 | SW2 to SW4 | PTS810 buttons | project | KiCad |
 | H1 to H4 | M3 mounting holes | KiCad | KiCad |
 
 "project" is `hw/klein-star-ein.kicad_sym` and `hw/klein-star-ein.pretty`.
+
+## Pinout
+
+![Ball map](fpga/ballmap.png)
+
+Planned with [xilinx-ballout-tools](https://github.com/zbigos/xilinx-ballout-tools). Change `fpga/klein-star-ein.yaml`, then run the tool to get the other files again:
+
+```sh
+ballout plan klein-star-ein.yaml -o out
+```
+
+| File | Contents |
+|---|---|
+| `fpga/klein-star-ein.yaml` | the configuration: interfaces and locked balls |
+| `fpga/pins.xdc` | constraints for Vivado |
+| `fpga/pinout.csv` | every signal with its ball, bank and I/O standard |
 
 ## System clock
 

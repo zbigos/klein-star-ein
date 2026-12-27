@@ -13,4 +13,8 @@
   (lib (name "TI_VTT")(type "KiCad")(uri "${GIGALIB_DIR}/parts/vtt/ti/symbols/TI_VTT.kicad_sym")(options "")(descr "gigalib"))
   (lib (name "Micron_DDR3")(type "KiCad")(uri "${GIGALIB_DIR}/parts/sdram/micron/symbols/Micron_DDR3.kicad_sym")(options "")(descr "gigalib"))
   (lib (name "Panasonic_AluCaps")(type "KiCad")(uri "${GIGALIB_DIR}/parts/electrolytic/panasonic/symbols/Panasonic_AluCaps.kicad_sym")(options "")(descr "gigalib"))
+  (lib (name "Nexperia_ESD_SOT")(type "KiCad")(uri "${GIGALIB_DIR}/parts/esd/nexperia/symbols/Nexperia_ESD_SOT.kicad_sym")(options "")(descr "gigalib"))
+  (lib (name "Nexperia_TVS_CFP")(type "KiCad")(uri "${GIGALIB_DIR}/parts/tvs/nexperia/symbols/Nexperia_TVS_CFP.kicad_sym")(options "")(descr "gigalib"))
+  (lib (name "Nexperia_MOSFETs_Dual")(type "KiCad")(uri "${GIGALIB_DIR}/parts/mosfets/nexperia/symbols/Nexperia_MOSFETs_Dual.kicad_sym")(options "")(descr "gigalib"))
+  (lib (name "Wurth_LED")(type "KiCad")(uri "${GIGALIB_DIR}/parts/leds/wurth/symbols/Wurth_LED.kicad_sym")(options "")(descr "gigalib"))
 )

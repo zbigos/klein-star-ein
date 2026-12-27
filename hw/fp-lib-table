@@ -10,4 +10,8 @@
   (lib (name "TI_VTT_Packages")(type "KiCad")(uri "${GIGALIB_DIR}/parts/vtt/ti/footprints/TI_VTT_Packages.pretty")(options "")(descr "gigalib"))
   (lib (name "Micron_DDR3_Packages")(type "KiCad")(uri "${GIGALIB_DIR}/parts/sdram/micron/footprints/Micron_DDR3_Packages.pretty")(options "")(descr "gigalib"))
   (lib (name "Panasonic_Capacitors")(type "KiCad")(uri "${GIGALIB_DIR}/parts/electrolytic/panasonic/footprints/Panasonic_Capacitors.pretty")(options "")(descr "gigalib"))
+  (lib (name "Nexperia_ESD")(type "KiCad")(uri "${GIGALIB_DIR}/parts/esd/nexperia/footprints/Nexperia_ESD.pretty")(options "")(descr "gigalib"))
+  (lib (name "Nexperia_TVS")(type "KiCad")(uri "${GIGALIB_DIR}/parts/tvs/nexperia/footprints/Nexperia_TVS.pretty")(options "")(descr "gigalib"))
+  (lib (name "Nexperia_MOSFETs")(type "KiCad")(uri "${GIGALIB_DIR}/parts/mosfets/nexperia/footprints/Nexperia_MOSFETs.pretty")(options "")(descr "gigalib"))
+  (lib (name "Wurth_LEDs")(type "KiCad")(uri "${GIGALIB_DIR}/parts/leds/wurth/footprints/Wurth_LEDs.pretty")(options "")(descr "gigalib"))
 )

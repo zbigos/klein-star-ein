@@ -1030,6 +1030,10 @@
     [
       "a0eebc22-2906-5c44-9b50-82369426bb2d",
       "power_supply"
+    ],
+    [
+      "b3f69de4-c0b9-51ef-824f-0106a7e67bef",
+      "leds"
     ]
   ],
   "text_variables": {},

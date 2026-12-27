@@ -3037,7 +3037,7 @@
 		)
 		(uuid "149edb5d-53ce-51a3-b773-9147a960ecef")
 	)
-	(label "LED2"
+	(label "LED3"
 		(at 109.22 66.04 0)
 		(effects
 			(font
@@ -3048,7 +3048,7 @@
 		(uuid "1fd67b3b-b524-5960-9534-ed3d49ef6d8f")
 	)
 	(label "D6_K"
-		(at 91.44 121.92 90)
+		(at 91.44 115.57 90)
 		(effects
 			(font
 				(size 0.635 0.635)
@@ -3097,7 +3097,7 @@
 		)
 		(uuid "3dc4d13b-cc46-5675-91c1-6fab9ca740a6")
 	)
-	(label "LED5"
+	(label "LED6"
 		(at 43.18 127 0)
 		(effects
 			(font
@@ -3138,7 +3138,7 @@
 		(uuid "48c95c9c-de19-5eb6-9806-63e299fdf9de")
 	)
 	(label "D2_K"
-		(at 91.44 67.31 90)
+		(at 91.44 60.96 90)
 		(effects
 			(font
 				(size 0.635 0.635)
@@ -3147,7 +3147,7 @@
 		)
 		(uuid "4c7ba1bf-f797-5dc9-b09e-d9fd65d1668c")
 	)
-	(label "LED1"
+	(label "LED2"
 		(at 43.18 72.39 0)
 		(effects
 			(font
@@ -3157,7 +3157,7 @@
 		)
 		(uuid "5300205f-0081-5d59-bd5f-3fe203e53a96")
 	)
-	(label "LED0"
+	(label "LED1"
 		(at 43.18 66.04 0)
 		(effects
 			(font
@@ -3187,7 +3187,7 @@
 		)
 		(uuid "5c1fdb04-50a6-5b8d-ace4-9ad24f27b57f")
 	)
-	(label "LED3"
+	(label "LED4"
 		(at 109.22 72.39 0)
 		(effects
 			(font
@@ -3207,7 +3207,7 @@
 		)
 		(uuid "7c1849ad-5a98-5a09-923b-88c73fa379b6")
 	)
-	(label "LED6"
+	(label "LED7"
 		(at 109.22 120.65 0)
 		(effects
 			(font
@@ -3228,7 +3228,7 @@
 		(uuid "83be957e-00b2-5ca6-a5d1-1e00c9a00293")
 	)
 	(label "D8_K"
-		(at 157.48 121.92 90)
+		(at 157.48 115.57 90)
 		(effects
 			(font
 				(size 0.635 0.635)
@@ -3238,7 +3238,7 @@
 		(uuid "8751c91b-af3a-5988-bccd-59bf691d03c0")
 	)
 	(label "D4_K"
-		(at 157.48 67.31 90)
+		(at 157.48 60.96 90)
 		(effects
 			(font
 				(size 0.635 0.635)
@@ -3267,7 +3267,7 @@
 		)
 		(uuid "9c28b9c2-39a9-5dc5-8722-341a24e13bac")
 	)
-	(label "LED7"
+	(label "LED8"
 		(at 109.22 127 0)
 		(effects
 			(font
@@ -3297,7 +3297,7 @@
 		)
 		(uuid "e9f88a1a-03e1-518a-b32f-733bafac2e5e")
 	)
-	(label "LED4"
+	(label "LED5"
 		(at 43.18 120.65 0)
 		(effects
 			(font
@@ -3337,7 +3337,7 @@
 		)
 		(uuid "fe3b647f-0706-5c84-8180-d65bf74e8690")
 	)
-	(global_label "LED[0..7]"
+	(global_label "LED[1..8]"
 		(shape input)
 		(at 35.56 27.94 180)
 		(effects

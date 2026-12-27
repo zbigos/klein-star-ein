@@ -10636,112 +10636,16 @@
 		)
 	)
 	(junction
-		(at 156.21 95.25)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "054ed1ba-aefa-442f-b0b0-6b1077ef5c86")
-	)
-	(junction
-		(at 203.2 46.99)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "06fc97a6-61db-421c-b996-1842ecf258d0")
-	)
-	(junction
-		(at 151.13 97.79)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0dede4de-adfb-4f2e-beab-a1a2583ab95e")
-	)
-	(junction
-		(at 201.93 97.79)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "10e6bf4d-eb07-404e-b125-10a0ee6f93df")
-	)
-	(junction
-		(at 151.13 46.99)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1bdfb67c-3c6b-49e5-b7ac-fae4f229cbd7")
-	)
-	(junction
-		(at 196.85 95.25)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1e27808a-5370-4883-80e1-e6aaf91f2bbd")
-	)
-	(junction
-		(at 198.12 44.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2f6fcbe8-16bd-44e0-a896-4c2837e82676")
-	)
-	(junction
-		(at 140.97 102.87)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4025b2a7-2b78-4522-9e0e-afa885bf5cb9")
-	)
-	(junction
-		(at 208.28 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4c02c331-bf7d-4c39-9ff4-325b19a33cb1")
-	)
-	(junction
-		(at 156.21 44.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5406f4c1-29bb-4f68-8800-b4d8c8a43c54")
-	)
-	(junction
-		(at 140.97 52.07)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5f29d483-977b-4504-9781-c1802dabcf31")
-	)
-	(junction
-		(at 212.09 102.87)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6b6e2432-fea3-4148-80f5-a1224b02f7ce")
-	)
-	(junction
 		(at 166.37 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8fb40c92-1977-45cb-9def-7c892ca4919e")
 	)
 	(junction
-		(at 146.05 100.33)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b09a457f-3c06-4082-a95e-4655448ebc69")
-	)
-	(junction
-		(at 146.05 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b53dfc37-aac3-49ce-9d33-4bfb0652f9d2")
-	)
-	(junction
-		(at 207.01 100.33)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dd267228-2596-482c-aee1-2d5b2dacd7f9")
-	)
-	(junction
 		(at 166.37 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f648f77f-d8eb-557b-ad2b-2c6dfefd3082")
-	)
-	(junction
-		(at 213.36 52.07)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f6809698-d45f-45c1-ae32-5bba9285d6b2")
 	)
 	(no_connect
 		(at 46.99 44.45)
@@ -10831,7 +10735,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 46.99) (xy 226.06 46.99)
+			(xy 189.23 46.99) (xy 205.74 46.99)
 		)
 		(stroke
 			(width 0)
@@ -10851,36 +10755,6 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 100.33) (xy 207.01 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "05230236-6781-508b-9b99-857ce9d318ac")
-	)
-	(wire
-		(pts
-			(xy 201.93 97.79) (xy 223.52 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0690b1e2-9030-472f-ae7f-25fc5bd699f1")
-	)
-	(wire
-		(pts
-			(xy 189.23 97.79) (xy 201.93 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "072bce33-f74b-543d-87c4-dcb6dc166950")
-	)
-	(wire
-		(pts
 			(xy 173.99 92.71) (xy 173.99 120.65)
 		)
 		(stroke
@@ -10888,6 +10762,26 @@
 			(type default)
 		)
 		(uuid "0e943905-d06a-50a4-9cb2-b00454dc00a8")
+	)
+	(wire
+		(pts
+			(xy 189.23 100.33) (xy 204.47 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f43e1b6-038e-4d05-ac23-5c94742e3e73")
+	)
+	(wire
+		(pts
+			(xy 215.9 55.88) (xy 228.6 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10e896a6-47d9-43e3-ad1c-de11b9c638f7")
 	)
 	(wire
 		(pts
@@ -10901,13 +10795,43 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 49.53) (xy 208.28 55.88)
+			(xy 214.63 116.84) (xy 227.33 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1876f0c3-43f4-5a63-ad25-78c01d0401b2")
+		(uuid "14169f71-d822-406b-9103-8dbbf40ff9ee")
+	)
+	(wire
+		(pts
+			(xy 215.9 80.01) (xy 228.6 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15748236-68ec-4db2-af02-7be8adf16036")
+	)
+	(wire
+		(pts
+			(xy 215.9 95.25) (xy 228.6 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17cddce6-fcfd-4d79-b91e-1f8be40eb728")
+	)
+	(wire
+		(pts
+			(xy 215.9 85.09) (xy 228.6 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cb9dfdc-2e2d-4b92-837f-56baacf30ffa")
 	)
 	(wire
 		(pts
@@ -10941,7 +10865,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 68.58) (xy 148.59 69.85)
+			(xy 204.47 31.75) (xy 203.2 31.75)
 		)
 		(stroke
 			(width 0)
@@ -10951,7 +10875,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 102.87) (xy 176.53 102.87)
+			(xy 153.67 102.87) (xy 176.53 102.87)
 		)
 		(stroke
 			(width 0)
@@ -10971,16 +10895,6 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 95.25) (xy 196.85 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "259d94e4-4f70-52c0-82df-fa2fb01ed46f")
-	)
-	(wire
-		(pts
 			(xy 166.37 64.77) (xy 166.37 69.85)
 		)
 		(stroke
@@ -10988,16 +10902,6 @@
 			(type default)
 		)
 		(uuid "27b0785d-26ca-50a6-80a5-ca1751b709fa")
-	)
-	(wire
-		(pts
-			(xy 156.21 44.45) (xy 156.21 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "289ac054-24d7-5427-889a-79be1e310214")
 	)
 	(wire
 		(pts
@@ -11031,27 +10935,17 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 100.33) (xy 223.52 100.33)
+			(xy 189.23 97.79) (xy 204.47 97.79)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "30f09172-a259-4ee0-b019-94c74cc29115")
+		(uuid "38679c0b-9bb8-4db7-bc9c-48aa132c0ecb")
 	)
 	(wire
 		(pts
-			(xy 201.93 97.79) (xy 201.93 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "361e9f4f-4fac-59aa-83cd-0fe1779f7371")
-	)
-	(wire
-		(pts
-			(xy 146.05 100.33) (xy 176.53 100.33)
+			(xy 153.67 100.33) (xy 176.53 100.33)
 		)
 		(stroke
 			(width 0)
@@ -11081,13 +10975,13 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 95.25) (xy 156.21 95.25)
+			(xy 214.63 111.76) (xy 227.33 111.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4212f8ea-7d1e-54e7-8065-9f9a85c32299")
+		(uuid "3c75506e-7654-4c63-b565-76b273955ed6")
 	)
 	(wire
 		(pts
@@ -11101,17 +10995,27 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 49.53) (xy 146.05 49.53)
+			(xy 214.63 121.92) (xy 227.33 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "45661f89-d221-56dc-91a7-48d7e12b7571")
+		(uuid "46135332-36d0-42a2-bc29-da92f11e908c")
 	)
 	(wire
 		(pts
-			(xy 146.05 49.53) (xy 176.53 49.53)
+			(xy 215.9 90.17) (xy 228.6 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "490a913d-d02c-4083-8893-21c6cae6d60d")
+	)
+	(wire
+		(pts
+			(xy 152.4 49.53) (xy 176.53 49.53)
 		)
 		(stroke
 			(width 0)
@@ -11131,7 +11035,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 46.99) (xy 176.53 46.99)
+			(xy 152.4 46.99) (xy 176.53 46.99)
 		)
 		(stroke
 			(width 0)
@@ -11151,23 +11055,13 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 100.33) (xy 207.01 106.68)
+			(xy 217.17 34.29) (xy 229.87 34.29)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "54a7ebc3-68e1-58f9-895d-d348759870a3")
-	)
-	(wire
-		(pts
-			(xy 156.21 95.25) (xy 156.21 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5689eca4-87b0-58ca-8bcf-f19d6dedfded")
+		(uuid "577231a3-51f3-494f-a1bd-a27e4e2a4fc1")
 	)
 	(wire
 		(pts
@@ -11201,7 +11095,27 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 97.79) (xy 176.53 97.79)
+			(xy 217.17 24.13) (xy 229.87 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f37b98e-3357-44af-8c5b-25ef6fac10a2")
+	)
+	(wire
+		(pts
+			(xy 217.17 29.21) (xy 229.87 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f5b87f8-1683-4931-99db-ebac716d1966")
+	)
+	(wire
+		(pts
+			(xy 153.67 97.79) (xy 176.53 97.79)
 		)
 		(stroke
 			(width 0)
@@ -11211,13 +11125,13 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 100.33) (xy 146.05 100.33)
+			(xy 215.9 60.96) (xy 228.6 60.96)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "62ac7a26-3baa-5b02-91b2-4057d453a717")
+		(uuid "6077c2ca-eba6-4f2a-aa00-07c40fa7abc0")
 	)
 	(wire
 		(pts
@@ -11231,17 +11145,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 52.07) (xy 213.36 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6435309e-9c48-58cb-8e08-c8d7486e53e6")
-	)
-	(wire
-		(pts
-			(xy 156.21 44.45) (xy 176.53 44.45)
+			(xy 152.4 44.45) (xy 176.53 44.45)
 		)
 		(stroke
 			(width 0)
@@ -11251,7 +11155,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 68.58) (xy 205.74 69.85)
+			(xy 203.2 58.42) (xy 201.93 58.42)
 		)
 		(stroke
 			(width 0)
@@ -11281,7 +11185,17 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 44.45) (xy 226.06 44.45)
+			(xy 214.63 106.68) (xy 227.33 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f356cf7-f269-49ba-b4ca-edae3f76d0dd")
+	)
+	(wire
+		(pts
+			(xy 189.23 44.45) (xy 205.74 44.45)
 		)
 		(stroke
 			(width 0)
@@ -11291,23 +11205,13 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 102.87) (xy 212.09 102.87)
+			(xy 189.23 102.87) (xy 204.47 102.87)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7d6f3dbc-4fac-558b-b36d-8b78777c03d2")
-	)
-	(wire
-		(pts
-			(xy 189.23 49.53) (xy 208.28 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "817b0cc8-d6dd-56a4-88c7-62c9923d33dd")
+		(uuid "72a363b2-c4d7-4cc0-8dec-30f579a5d5e4")
 	)
 	(wire
 		(pts
@@ -11321,17 +11225,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 102.87) (xy 223.52 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "843f16ee-e579-42f7-b2ac-6fd5e169bb58")
-	)
-	(wire
-		(pts
-			(xy 140.97 52.07) (xy 176.53 52.07)
+			(xy 152.4 52.07) (xy 176.53 52.07)
 		)
 		(stroke
 			(width 0)
@@ -11341,43 +11235,13 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 97.79) (xy 151.13 106.68)
+			(xy 215.9 50.8) (xy 228.6 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "86933bee-03ac-59af-b995-d2ce299f824c")
-	)
-	(wire
-		(pts
-			(xy 189.23 44.45) (xy 198.12 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8d9486ca-a139-5a26-9a3a-e43b7bd10f3b")
-	)
-	(wire
-		(pts
-			(xy 151.13 46.99) (xy 151.13 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f69b2e2-3684-5483-9c4f-272fccfec960")
-	)
-	(wire
-		(pts
-			(xy 140.97 52.07) (xy 140.97 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "94628a72-ec05-5b47-a153-1d3f5b44ab68")
+		(uuid "966c4ca1-600c-4f56-8df3-61c25f707cf1")
 	)
 	(wire
 		(pts
@@ -11391,6 +11255,16 @@
 	)
 	(wire
 		(pts
+			(xy 189.23 95.25) (xy 204.47 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9aef80d4-0c4d-4378-805c-64063c815112")
+	)
+	(wire
+		(pts
 			(xy 189.23 39.37) (xy 191.77 39.37)
 		)
 		(stroke
@@ -11401,23 +11275,13 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 49.53) (xy 146.05 55.88)
+			(xy 217.17 39.37) (xy 229.87 39.37)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a259acfe-15b4-5cbf-b8dd-55bbd685c9ae")
-	)
-	(wire
-		(pts
-			(xy 146.05 100.33) (xy 146.05 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6656993-b0a1-59e1-8753-4f5afaa3e7db")
+		(uuid "a2d09e1d-4a9a-4caa-bfbd-d2f261fc2c96")
 	)
 	(wire
 		(pts
@@ -11461,33 +11325,13 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 49.53) (xy 226.06 49.53)
+			(xy 189.23 49.53) (xy 205.74 49.53)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "b7c719bd-e8bf-4beb-9f1f-93c250ef886b")
-	)
-	(wire
-		(pts
-			(xy 128.27 46.99) (xy 151.13 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b88f8c11-2da2-5be2-bc09-08697c9f7050")
-	)
-	(wire
-		(pts
-			(xy 196.85 95.25) (xy 196.85 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b8e6801a-99ef-556c-beb7-8a1673c25fef")
 	)
 	(wire
 		(pts
@@ -11511,7 +11355,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 95.25) (xy 176.53 95.25)
+			(xy 153.67 95.25) (xy 176.53 95.25)
 		)
 		(stroke
 			(width 0)
@@ -11521,37 +11365,17 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 95.25) (xy 223.52 95.25)
+			(xy 215.9 66.04) (xy 228.6 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c594dddc-4c2d-4166-a5e9-56767bf035cc")
+		(uuid "c9c11f58-9e4a-45cd-9dfd-c5bbdd22abd9")
 	)
 	(wire
 		(pts
-			(xy 140.97 102.87) (xy 140.97 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c5c52cc1-2245-5a14-8df8-a7fcb66c722f")
-	)
-	(wire
-		(pts
-			(xy 128.27 97.79) (xy 151.13 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c822fcaf-81f2-53ff-8cd0-9dcfebd488cd")
-	)
-	(wire
-		(pts
-			(xy 204.47 119.38) (xy 204.47 120.65)
+			(xy 203.2 87.63) (xy 201.93 87.63)
 		)
 		(stroke
 			(width 0)
@@ -11571,37 +11395,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 102.87) (xy 212.09 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d0e8c9c1-7eae-5901-a79c-7b9742e551f9")
-	)
-	(wire
-		(pts
-			(xy 128.27 44.45) (xy 156.21 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d510784f-59a6-51f3-8bed-602bda0da77e")
-	)
-	(wire
-		(pts
-			(xy 189.23 46.99) (xy 203.2 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d73e6f8b-11e4-5f2c-8c93-b66217db689e")
-	)
-	(wire
-		(pts
-			(xy 148.59 119.38) (xy 148.59 120.65)
+			(xy 201.93 114.3) (xy 200.66 114.3)
 		)
 		(stroke
 			(width 0)
@@ -11618,16 +11412,6 @@
 			(type default)
 		)
 		(uuid "dbf6df1a-7c9a-5666-9b86-525c1fc97067")
-	)
-	(wire
-		(pts
-			(xy 198.12 44.45) (xy 198.12 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e77df8e1-a012-50a6-ab6d-d971b54c34a0")
 	)
 	(wire
 		(pts
@@ -11651,53 +11435,13 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 52.07) (xy 226.06 52.07)
+			(xy 189.23 52.07) (xy 205.74 52.07)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ee2c740b-a316-45f8-aef9-1d1b3f6da520")
-	)
-	(wire
-		(pts
-			(xy 128.27 102.87) (xy 140.97 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f1d49fba-5d69-54e5-a19a-f6a385430af4")
-	)
-	(wire
-		(pts
-			(xy 128.27 52.07) (xy 140.97 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f352d521-13e2-5ecd-8f28-0d1d1d598118")
-	)
-	(wire
-		(pts
-			(xy 213.36 52.07) (xy 213.36 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f7adeb59-c4c4-50f9-ac4a-5a392ceff9ff")
-	)
-	(wire
-		(pts
-			(xy 203.2 46.99) (xy 203.2 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fa0dd4c4-e06f-55c4-82bf-30929e986235")
 	)
 	(label "PMOD2_IO3"
 		(at 34.29 67.31 0)
@@ -11708,6 +11452,26 @@
 			(justify left bottom)
 		)
 		(uuid "079bbe88-b54f-5076-9a58-a79919475789")
+	)
+	(label "PMOD2_IO5"
+		(at 228.6 90.17 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0d818bbd-fbac-4f61-9e81-5befa21a6bf8")
+	)
+	(label "PMOD2_IO3"
+		(at 227.33 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1ca2bc6e-623c-44a8-a928-59db45a9bb8f")
 	)
 	(label "PMOD1_IO1"
 		(at 110.49 31.75 180)
@@ -11729,8 +11493,18 @@
 		)
 		(uuid "269f6af3-bd3e-55ef-b816-f1f4187a649f")
 	)
+	(label "PMOD2_IO7"
+		(at 227.33 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "27abe0f8-c6d5-4cb6-a2b8-5de915095743")
+	)
 	(label "PMOD1_IO1"
-		(at 128.27 49.53 0)
+		(at 152.4 49.53 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11739,8 +11513,18 @@
 		)
 		(uuid "2c87027c-24d3-540c-8822-548a30bb1839")
 	)
+	(label "PMOD1_IO6"
+		(at 228.6 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2caec07e-1ab6-456f-aa93-1ec56418418a")
+	)
 	(label "PMOD2_IO3"
-		(at 128.27 95.25 0)
+		(at 153.67 95.25 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11758,6 +11542,16 @@
 			(justify left bottom)
 		)
 		(uuid "35d14acf-e507-5b53-906c-2a29f7d1bbf9")
+	)
+	(label "PMOD2_IO1"
+		(at 228.6 85.09 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3b0edb97-60d8-460d-b7a9-d9df779a6279")
 	)
 	(label "PMOD1_IO0"
 		(at 110.49 34.29 180)
@@ -11799,8 +11593,28 @@
 		)
 		(uuid "4e6cf3bb-da63-555e-a8bc-e1b24fddb128")
 	)
+	(label "PMOD1_IO3"
+		(at 228.6 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "50db1179-33e4-405e-901f-303fa5ce8150")
+	)
+	(label "PMOD2_IO2"
+		(at 227.33 106.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "58b45d86-8063-4f0d-8f8f-a74db82db176")
+	)
 	(label "PMOD2_IO4"
-		(at 223.52 102.87 180)
+		(at 204.47 102.87 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11819,8 +11633,18 @@
 		)
 		(uuid "6b645a3d-8d2a-56a5-bb0e-7c58e4e698ad")
 	)
+	(label "PMOD1_IO7"
+		(at 228.6 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6dc9a9fb-4cdd-4f29-aa71-f238917d80d6")
+	)
 	(label "PMOD2_IO6"
-		(at 223.52 97.79 180)
+		(at 204.47 97.79 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11840,7 +11664,7 @@
 		(uuid "75d0035c-1473-5aaf-aa68-b28c6bd62ab5")
 	)
 	(label "PMOD2_IO5"
-		(at 223.52 100.33 180)
+		(at 204.47 100.33 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11849,8 +11673,18 @@
 		)
 		(uuid "7c115869-96de-5372-9d45-3d4f4f9b4720")
 	)
+	(label "PMOD1_IO5"
+		(at 229.87 34.29 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8d4c124d-c274-4709-97cc-82185ce65f1b")
+	)
 	(label "PMOD1_IO0"
-		(at 128.27 52.07 0)
+		(at 152.4 52.07 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11859,8 +11693,38 @@
 		)
 		(uuid "95414e55-3edf-589c-862b-1b725ea801a9")
 	)
+	(label "PMOD1_IO2"
+		(at 228.6 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "98a78320-17d6-4db1-aea1-6395fa51dcd7")
+	)
+	(label "PMOD2_IO6"
+		(at 227.33 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a002ddba-da7d-4b54-b120-16e7cb8f732e")
+	)
+	(label "PMOD1_IO0"
+		(at 229.87 24.13 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a8e1b6f1-0890-4bfc-9fdf-0aba520e1a80")
+	)
 	(label "PMOD1_IO4"
-		(at 226.06 52.07 180)
+		(at 205.74 52.07 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11870,7 +11734,7 @@
 		(uuid "ad16fcad-1e2d-568d-96ce-c1fd68ee345c")
 	)
 	(label "PMOD2_IO2"
-		(at 128.27 97.79 0)
+		(at 153.67 97.79 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11900,7 +11764,7 @@
 		(uuid "b54fc599-bd61-599f-8db3-f2276e41284a")
 	)
 	(label "PMOD1_IO7"
-		(at 226.06 44.45 180)
+		(at 205.74 44.45 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11910,7 +11774,7 @@
 		(uuid "b64eb764-3e7e-5f57-861d-404a8e09890e")
 	)
 	(label "PMOD2_IO0"
-		(at 128.27 102.87 0)
+		(at 153.67 102.87 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11930,7 +11794,7 @@
 		(uuid "b909efcd-97f1-5f5f-8eea-65023fc09f02")
 	)
 	(label "PMOD2_IO1"
-		(at 128.27 100.33 0)
+		(at 153.67 100.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11959,8 +11823,18 @@
 		)
 		(uuid "ccb6df32-77ef-55d3-9772-afacad79dda1")
 	)
+	(label "PMOD2_IO4"
+		(at 228.6 95.25 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d00eaaa4-1274-41a2-aca5-86bc6e9ffecb")
+	)
 	(label "PMOD1_IO2"
-		(at 128.27 46.99 0)
+		(at 152.4 46.99 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11970,7 +11844,7 @@
 		(uuid "d2f2d88d-fb78-545d-8946-f4fab46e1635")
 	)
 	(label "PMOD1_IO6"
-		(at 226.06 46.99 180)
+		(at 205.74 46.99 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11989,8 +11863,18 @@
 		)
 		(uuid "d5a5f34c-01b4-58e1-abdb-c22cb0863691")
 	)
+	(label "PMOD1_IO4"
+		(at 229.87 39.37 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "da2f9660-29b5-4357-b17d-92b98422ce52")
+	)
 	(label "PMOD1_IO3"
-		(at 128.27 44.45 0)
+		(at 152.4 44.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12000,7 +11884,7 @@
 		(uuid "dd529545-ebe6-5608-bed5-1871bf78b0ee")
 	)
 	(label "PMOD1_IO5"
-		(at 226.06 49.53 180)
+		(at 205.74 49.53 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12009,8 +11893,18 @@
 		)
 		(uuid "e605540b-ff65-599f-ba9b-643f14c502c8")
 	)
+	(label "PMOD1_IO1"
+		(at 229.87 29.21 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "eba55f05-4a2f-463c-b74a-30c8feb6b01b")
+	)
 	(label "PMOD2_IO7"
-		(at 223.52 95.25 180)
+		(at 204.47 95.25 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12018,6 +11912,16 @@
 			(justify right bottom)
 		)
 		(uuid "ecca7fb2-f5d5-5506-a6c2-76011daa799c")
+	)
+	(label "PMOD2_IO0"
+		(at 228.6 80.01 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fbdfaab7-bbac-4fc6-be86-ada3a02e6395")
 	)
 	(symbol
 		(lib_id "klein-star-ein:GND")
@@ -12098,7 +12002,7 @@
 	)
 	(symbol
 		(lib_id "Nexperia_ESD_SOT:PESD3V3L4UG")
-		(at 148.59 111.76 0)
+		(at 209.55 114.3 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12108,7 +12012,7 @@
 		(dnp no)
 		(uuid "18b2bcf2-6926-51d9-85cf-9d53b68d08a3")
 		(property "Reference" "D11"
-			(at 137.16 111.76 90)
+			(at 209.55 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12118,7 +12022,7 @@
 			)
 		)
 		(property "Value" "PESD3V3L4UG"
-			(at 160.02 111.76 90)
+			(at 209.55 125.73 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12128,7 +12032,7 @@
 			)
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSSOP5_Nexperia_SOT353"
-			(at 148.59 111.76 0)
+			(at 209.55 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12139,7 +12043,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL4UF_G_W.pdf"
-			(at 148.59 111.76 0)
+			(at 209.55 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12150,7 +12054,7 @@
 			)
 		)
 		(property "Description" "ESD protection diode, unidirectional, 3.3 V standoff, 22 pF typ, 20 kV ESD, TSSOP5 (SOT353)"
-			(at 148.59 111.76 0)
+			(at 209.55 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12161,7 +12065,7 @@
 			)
 		)
 		(property "Spec" "3.3V 22pF Uni"
-			(at 161.29 111.76 90)
+			(at 209.55 127 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12171,7 +12075,7 @@
 			)
 		)
 		(property "Manufacturer" "Nexperia"
-			(at 148.59 111.76 0)
+			(at 209.55 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12182,7 +12086,7 @@
 			)
 		)
 		(property "MPN" "PESD3V3L4UG"
-			(at 148.59 111.76 0)
+			(at 209.55 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12193,7 +12097,7 @@
 			)
 		)
 		(property "Direction" "unidirectional"
-			(at 148.59 111.76 0)
+			(at 209.55 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12204,7 +12108,7 @@
 			)
 		)
 		(property "Vrwm" "3.3 V"
-			(at 148.59 111.76 0)
+			(at 209.55 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12215,7 +12119,7 @@
 			)
 		)
 		(property "Cd typ" "22 pF"
-			(at 148.59 111.76 0)
+			(at 209.55 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12226,7 +12130,7 @@
 			)
 		)
 		(property "Ipp max" "3 A"
-			(at 148.59 111.76 0)
+			(at 209.55 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12237,7 +12141,7 @@
 			)
 		)
 		(property "ESD" "20 kV"
-			(at 148.59 111.76 0)
+			(at 209.55 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12248,7 +12152,7 @@
 			)
 		)
 		(property "Pinout" "1:K 2:A 3:K 4:K 5:K"
-			(at 148.59 111.76 0)
+			(at 209.55 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12259,7 +12163,7 @@
 			)
 		)
 		(property "Package" "TSSOP5 (SOT353)"
-			(at 148.59 111.76 0)
+			(at 209.55 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12270,7 +12174,7 @@
 			)
 		)
 		(property "Status" "Production"
-			(at 148.59 111.76 0)
+			(at 209.55 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12383,7 +12287,7 @@
 	)
 	(symbol
 		(lib_id "klein-star-ein:GND")
-		(at 148.59 120.65 0)
+		(at 200.66 114.3 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12393,7 +12297,7 @@
 		(dnp no)
 		(uuid "1f9e8c89-8823-5987-b769-7dbcdf6e53a1")
 		(property "Reference" "#PWR510"
-			(at 148.59 120.65 0)
+			(at 200.66 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12404,7 +12308,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 148.59 125.25 0)
+			(at 196.06 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12414,7 +12318,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 148.59 120.65 0)
+			(at 200.66 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12425,7 +12329,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 148.59 120.65 0)
+			(at 200.66 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12436,7 +12340,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 148.59 120.65 0)
+			(at 200.66 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12537,7 +12441,7 @@
 	)
 	(symbol
 		(lib_id "Nexperia_ESD_SOT:PESD3V3L4UG")
-		(at 205.74 60.96 0)
+		(at 210.82 58.42 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12547,7 +12451,7 @@
 		(dnp no)
 		(uuid "4d1e9214-44d9-5681-ae34-b75efdef4771")
 		(property "Reference" "D10"
-			(at 194.31 60.96 90)
+			(at 210.82 46.99 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12557,7 +12461,7 @@
 			)
 		)
 		(property "Value" "PESD3V3L4UG"
-			(at 217.17 60.96 90)
+			(at 210.82 69.85 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12567,7 +12471,7 @@
 			)
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSSOP5_Nexperia_SOT353"
-			(at 205.74 60.96 0)
+			(at 210.82 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12578,7 +12482,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL4UF_G_W.pdf"
-			(at 205.74 60.96 0)
+			(at 210.82 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12589,7 +12493,7 @@
 			)
 		)
 		(property "Description" "ESD protection diode, unidirectional, 3.3 V standoff, 22 pF typ, 20 kV ESD, TSSOP5 (SOT353)"
-			(at 205.74 60.96 0)
+			(at 210.82 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12600,7 +12504,7 @@
 			)
 		)
 		(property "Spec" "3.3V 22pF Uni"
-			(at 218.44 60.96 90)
+			(at 210.82 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12610,7 +12514,7 @@
 			)
 		)
 		(property "Manufacturer" "Nexperia"
-			(at 205.74 60.96 0)
+			(at 210.82 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12621,7 +12525,7 @@
 			)
 		)
 		(property "MPN" "PESD3V3L4UG"
-			(at 205.74 60.96 0)
+			(at 210.82 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12632,7 +12536,7 @@
 			)
 		)
 		(property "Direction" "unidirectional"
-			(at 205.74 60.96 0)
+			(at 210.82 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12643,7 +12547,7 @@
 			)
 		)
 		(property "Vrwm" "3.3 V"
-			(at 205.74 60.96 0)
+			(at 210.82 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12654,7 +12558,7 @@
 			)
 		)
 		(property "Cd typ" "22 pF"
-			(at 205.74 60.96 0)
+			(at 210.82 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12665,7 +12569,7 @@
 			)
 		)
 		(property "Ipp max" "3 A"
-			(at 205.74 60.96 0)
+			(at 210.82 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12676,7 +12580,7 @@
 			)
 		)
 		(property "ESD" "20 kV"
-			(at 205.74 60.96 0)
+			(at 210.82 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12687,7 +12591,7 @@
 			)
 		)
 		(property "Pinout" "1:K 2:A 3:K 4:K 5:K"
-			(at 205.74 60.96 0)
+			(at 210.82 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12698,7 +12602,7 @@
 			)
 		)
 		(property "Package" "TSSOP5 (SOT353)"
-			(at 205.74 60.96 0)
+			(at 210.82 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12709,7 +12613,7 @@
 			)
 		)
 		(property "Status" "Production"
-			(at 205.74 60.96 0)
+			(at 210.82 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12745,7 +12649,7 @@
 	)
 	(symbol
 		(lib_id "klein-star-ein:GND")
-		(at 205.74 69.85 0)
+		(at 201.93 58.42 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12755,7 +12659,7 @@
 		(dnp no)
 		(uuid "50b41c01-4860-55d5-8541-eda2022e09d3")
 		(property "Reference" "#PWR507"
-			(at 205.74 69.85 0)
+			(at 201.93 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12766,7 +12670,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 205.74 74.45 0)
+			(at 197.33 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12776,7 +12680,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 205.74 69.85 0)
+			(at 201.93 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12787,7 +12691,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 69.85 0)
+			(at 201.93 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12798,7 +12702,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 205.74 69.85 0)
+			(at 201.93 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12822,7 +12726,7 @@
 	)
 	(symbol
 		(lib_id "Nexperia_ESD_SOT:PESD3V3L4UG")
-		(at 148.59 60.96 0)
+		(at 212.09 31.75 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12832,7 +12736,7 @@
 		(dnp no)
 		(uuid "585e0fb6-dfd3-5347-8ec0-3a11edbca603")
 		(property "Reference" "D9"
-			(at 137.16 60.96 90)
+			(at 212.09 20.32 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12842,7 +12746,7 @@
 			)
 		)
 		(property "Value" "PESD3V3L4UG"
-			(at 160.02 60.96 90)
+			(at 212.09 43.18 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12852,7 +12756,7 @@
 			)
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSSOP5_Nexperia_SOT353"
-			(at 148.59 60.96 0)
+			(at 212.09 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12863,7 +12767,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL4UF_G_W.pdf"
-			(at 148.59 60.96 0)
+			(at 212.09 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12874,7 +12778,7 @@
 			)
 		)
 		(property "Description" "ESD protection diode, unidirectional, 3.3 V standoff, 22 pF typ, 20 kV ESD, TSSOP5 (SOT353)"
-			(at 148.59 60.96 0)
+			(at 212.09 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12885,7 +12789,7 @@
 			)
 		)
 		(property "Spec" "3.3V 22pF Uni"
-			(at 161.29 60.96 90)
+			(at 212.09 44.45 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12895,7 +12799,7 @@
 			)
 		)
 		(property "Manufacturer" "Nexperia"
-			(at 148.59 60.96 0)
+			(at 212.09 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12906,7 +12810,7 @@
 			)
 		)
 		(property "MPN" "PESD3V3L4UG"
-			(at 148.59 60.96 0)
+			(at 212.09 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12917,7 +12821,7 @@
 			)
 		)
 		(property "Direction" "unidirectional"
-			(at 148.59 60.96 0)
+			(at 212.09 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12928,7 +12832,7 @@
 			)
 		)
 		(property "Vrwm" "3.3 V"
-			(at 148.59 60.96 0)
+			(at 212.09 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12939,7 +12843,7 @@
 			)
 		)
 		(property "Cd typ" "22 pF"
-			(at 148.59 60.96 0)
+			(at 212.09 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12950,7 +12854,7 @@
 			)
 		)
 		(property "Ipp max" "3 A"
-			(at 148.59 60.96 0)
+			(at 212.09 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12961,7 +12865,7 @@
 			)
 		)
 		(property "ESD" "20 kV"
-			(at 148.59 60.96 0)
+			(at 212.09 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12972,7 +12876,7 @@
 			)
 		)
 		(property "Pinout" "1:K 2:A 3:K 4:K 5:K"
-			(at 148.59 60.96 0)
+			(at 212.09 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12983,7 +12887,7 @@
 			)
 		)
 		(property "Package" "TSSOP5 (SOT353)"
-			(at 148.59 60.96 0)
+			(at 212.09 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12994,7 +12898,7 @@
 			)
 		)
 		(property "Status" "Production"
-			(at 148.59 60.96 0)
+			(at 212.09 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13370,7 +13274,7 @@
 	)
 	(symbol
 		(lib_id "klein-star-ein:GND")
-		(at 204.47 120.65 0)
+		(at 201.93 87.63 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13380,7 +13284,7 @@
 		(dnp no)
 		(uuid "adf42f39-4075-56a3-8685-916aa809eebf")
 		(property "Reference" "#PWR514"
-			(at 204.47 120.65 0)
+			(at 201.93 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13391,7 +13295,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 204.47 125.25 0)
+			(at 197.33 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13401,7 +13305,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 204.47 120.65 0)
+			(at 201.93 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13412,7 +13316,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 204.47 120.65 0)
+			(at 201.93 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13423,7 +13327,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 204.47 120.65 0)
+			(at 201.93 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13975,7 +13879,7 @@
 	)
 	(symbol
 		(lib_id "Nexperia_ESD_SOT:PESD3V3L4UG")
-		(at 204.47 111.76 0)
+		(at 210.82 87.63 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13985,7 +13889,7 @@
 		(dnp no)
 		(uuid "c3a477bd-bf53-5f6d-bab3-6bcaa90c2466")
 		(property "Reference" "D12"
-			(at 193.04 111.76 90)
+			(at 210.82 76.2 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13995,7 +13899,7 @@
 			)
 		)
 		(property "Value" "PESD3V3L4UG"
-			(at 215.9 111.76 90)
+			(at 210.82 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14005,7 +13909,7 @@
 			)
 		)
 		(property "Footprint" "Nexperia_ESD:D_TSSOP5_Nexperia_SOT353"
-			(at 204.47 111.76 0)
+			(at 210.82 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14016,7 +13920,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESDXL4UF_G_W.pdf"
-			(at 204.47 111.76 0)
+			(at 210.82 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14027,7 +13931,7 @@
 			)
 		)
 		(property "Description" "ESD protection diode, unidirectional, 3.3 V standoff, 22 pF typ, 20 kV ESD, TSSOP5 (SOT353)"
-			(at 204.47 111.76 0)
+			(at 210.82 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14038,7 +13942,7 @@
 			)
 		)
 		(property "Spec" "3.3V 22pF Uni"
-			(at 217.17 111.76 90)
+			(at 210.82 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14048,7 +13952,7 @@
 			)
 		)
 		(property "Manufacturer" "Nexperia"
-			(at 204.47 111.76 0)
+			(at 210.82 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14059,7 +13963,7 @@
 			)
 		)
 		(property "MPN" "PESD3V3L4UG"
-			(at 204.47 111.76 0)
+			(at 210.82 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14070,7 +13974,7 @@
 			)
 		)
 		(property "Direction" "unidirectional"
-			(at 204.47 111.76 0)
+			(at 210.82 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14081,7 +13985,7 @@
 			)
 		)
 		(property "Vrwm" "3.3 V"
-			(at 204.47 111.76 0)
+			(at 210.82 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14092,7 +13996,7 @@
 			)
 		)
 		(property "Cd typ" "22 pF"
-			(at 204.47 111.76 0)
+			(at 210.82 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14103,7 +14007,7 @@
 			)
 		)
 		(property "Ipp max" "3 A"
-			(at 204.47 111.76 0)
+			(at 210.82 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14114,7 +14018,7 @@
 			)
 		)
 		(property "ESD" "20 kV"
-			(at 204.47 111.76 0)
+			(at 210.82 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14125,7 +14029,7 @@
 			)
 		)
 		(property "Pinout" "1:K 2:A 3:K 4:K 5:K"
-			(at 204.47 111.76 0)
+			(at 210.82 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14136,7 +14040,7 @@
 			)
 		)
 		(property "Package" "TSSOP5 (SOT353)"
-			(at 204.47 111.76 0)
+			(at 210.82 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14147,7 +14051,7 @@
 			)
 		)
 		(property "Status" "Production"
-			(at 204.47 111.76 0)
+			(at 210.82 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15784,7 +15688,7 @@
 	)
 	(symbol
 		(lib_id "klein-star-ein:GND")
-		(at 148.59 69.85 0)
+		(at 203.2 31.75 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15794,7 +15698,7 @@
 		(dnp no)
 		(uuid "ea8134a2-c73b-50ea-9fb8-2f677f0dc0f4")
 		(property "Reference" "#PWR503"
-			(at 148.59 69.85 0)
+			(at 203.2 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15805,7 +15709,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 148.59 74.45 0)
+			(at 198.6 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15815,7 +15719,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 148.59 69.85 0)
+			(at 203.2 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15826,7 +15730,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 148.59 69.85 0)
+			(at 203.2 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15837,7 +15741,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 148.59 69.85 0)
+			(at 203.2 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

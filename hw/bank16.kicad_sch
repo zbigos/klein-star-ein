@@ -10635,7 +10635,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Bank 16 (VCCO +3V3): PMOD4, right edge, upper; LED0 to LED7 (high = on); UART to the RP2040 USB bridge - F13 UART_TX (FPGA out),\nF14 UART_RX (FPGA in), LVCMOS33. Other pins free (3.3 V).\nIO0 to IO3 are socket pins 1 to 4, IO4 to IO7 are pins 7 to 10. The numbers in the connector symbol are KiCad pads: pad 11 is socket pin 1.\nThe diodes go next to the sockets."
+	(text "Bank 16 (VCCO +3V3): PMOD4, right edge, upper; LED1 to LED8 (high = on); UART to the RP2040 USB bridge - F13 UART_TX (FPGA out),\nF14 UART_RX (FPGA in), LVCMOS33. Other pins free (3.3 V).\nIO0 to IO3 are socket pins 1 to 4, IO4 to IO7 are pins 7 to 10. The numbers in the connector symbol are KiCad pads: pad 11 is socket pin 1.\nThe diodes go next to the sockets."
 		(exclude_from_sim no)
 		(at 20.32 127 0)
 		(effects
@@ -11574,7 +11574,7 @@
 			)
 		)
 	)
-	(global_label "LED6"
+	(global_label "LED7"
 		(shape output)
 		(at 269.24 38.1 0)
 		(fields_autoplaced yes)
@@ -11597,7 +11597,7 @@
 			)
 		)
 	)
-	(global_label "LED0"
+	(global_label "LED1"
 		(shape output)
 		(at 187.96 91.44 180)
 		(fields_autoplaced yes)
@@ -11620,7 +11620,7 @@
 			)
 		)
 	)
-	(global_label "LED7"
+	(global_label "LED2"
 		(shape output)
 		(at 269.24 40.64 0)
 		(fields_autoplaced yes)
@@ -11643,7 +11643,7 @@
 			)
 		)
 	)
-	(global_label "LED1"
+	(global_label "LED4"
 		(shape output)
 		(at 187.96 88.9 180)
 		(fields_autoplaced yes)
@@ -11666,7 +11666,7 @@
 			)
 		)
 	)
-	(global_label "LED3"
+	(global_label "LED6"
 		(shape output)
 		(at 269.24 35.56 0)
 		(fields_autoplaced yes)
@@ -11689,7 +11689,7 @@
 			)
 		)
 	)
-	(global_label "LED4"
+	(global_label "LED5"
 		(shape output)
 		(at 269.24 27.94 0)
 		(fields_autoplaced yes)
@@ -11712,7 +11712,7 @@
 			)
 		)
 	)
-	(global_label "LED5"
+	(global_label "LED8"
 		(shape output)
 		(at 269.24 30.48 0)
 		(fields_autoplaced yes)
@@ -11735,7 +11735,7 @@
 			)
 		)
 	)
-	(global_label "LED2"
+	(global_label "LED3"
 		(shape output)
 		(at 269.24 33.02 0)
 		(fields_autoplaced yes)

@@ -158,10 +158,10 @@
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
-        "min_through_hole_diameter": 0.3,
+        "min_through_hole_diameter": 0.2,
         "min_track_width": 0.05,
-        "min_via_annular_width": 0.1,
-        "min_via_diameter": 0.5,
+        "min_via_annular_width": 0.05,
+        "min_via_diameter": 0.3,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
@@ -212,6 +212,7 @@
       "track_widths": [
         0.0,
         0.09,
+        0.1,
         0.12,
         0.15,
         0.2,
@@ -975,7 +976,7 @@
         "uuid": "3696f56e-c6ca-565d-ba57-9472ae73001a"
       }
     ],
-    "used_designators": "H1-4,SW3-4,J4-7,R44-48,#PWR57,#PWR89-91,#PWR93-95,#PWR104,#PWR106,#PWR108,#PWR111-113,#PWR119-120,#PWR160,#PWR210,#PWR212-213,#PWR219-222,#PWR227,#PWR229,#PWR231,#PWR233,#PWR235,#PWR237,#PWR239-247,L5,L7-9,C85-90,C132-135,C170-171,C178-209,U13-14",
+    "used_designators": "H1-4,SW3-4,J4-7,R44-48,#PWR57,#PWR89-91,#PWR93-95,#PWR104,#PWR106,#PWR108,#PWR111-113,#PWR119-120,#PWR160,#PWR210,#PWR212-213,#PWR219-222,#PWR227,#PWR229,#PWR231,#PWR233,#PWR235,#PWR237,#PWR239-247,L5,L7-9,C85-90,C132-135,C170-171,C178-209,U13-14,TP1-3",
     "variants": []
   },
   "sheets": [

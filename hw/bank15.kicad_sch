@@ -11318,7 +11318,7 @@
 		(uuid "0e661e55-f277-5f36-acde-3cf5e70f25c1")
 	)
 	(label "PMOD3_IO1"
-		(at 19.05 74.93 0)
+		(at 19.05 77.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11358,7 +11358,7 @@
 		(uuid "3e712c20-5c5a-5176-91f2-cf8dd923e981")
 	)
 	(label "PMOD3_IO4"
-		(at 19.05 67.31 0)
+		(at 19.05 95.25 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11378,7 +11378,7 @@
 		(uuid "9a2827b7-9b85-5572-aafb-b7708a9541aa")
 	)
 	(label "PMOD3_IO5"
-		(at 19.05 64.77 0)
+		(at 19.05 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11388,7 +11388,7 @@
 		(uuid "a3be9753-70e8-543a-9aa5-ed3c6c0ce328")
 	)
 	(label "PMOD3_IO2"
-		(at 19.05 95.25 0)
+		(at 19.05 67.31 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11418,7 +11418,7 @@
 		(uuid "df629849-42da-5090-ae19-4137d180d608")
 	)
 	(label "PMOD3_IO3"
-		(at 19.05 92.71 0)
+		(at 19.05 64.77 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11428,7 +11428,7 @@
 		(uuid "f1757af5-bce0-5930-9a82-045197ab8325")
 	)
 	(label "PMOD3_IO0"
-		(at 19.05 77.47 0)
+		(at 19.05 74.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)

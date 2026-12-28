@@ -27,7 +27,7 @@ The library tables are in the project, so there are no libraries to add by hand.
 
 ## Parts that are not in gigalib
 
-All capacitors, resistors and inductors, the DDR3L chips (U2, U3) and their VTT regulator (U5), the flash chips of the FPGA and the RP2040 (U14, U7, the same W25Q128JV), the FPGA's clock (X1) and the RP2040's (X2), the LEDs (D1 to D8), their MOSFETs (Q1 to Q4) and the ESD and TVS diodes (D9 to D20) come from gigalib. These don't:
+All capacitors, resistors and inductors, the DDR3L chips (U2, U3) and their VTT regulator (U5), the flash chips of the FPGA and the RP2040 (U14, U7, the same W25Q128JV), the FPGA's clocks (X1, X3) and the RP2040's (X2), the LEDs (D1 to D8), their MOSFETs (Q1 to Q4) and the ESD and TVS diodes (D9 to D20) come from gigalib. These don't:
 
 | Ref | Part | Symbol | Footprint |
 |---|---|---|---|
@@ -62,14 +62,27 @@ ballout plan klein-star-ein.yaml -o out
 | `fpga/pins.xdc` | constraints for Vivado |
 | `fpga/pinout.csv` | every signal with its ball, bank and I/O standard |
 
-## System clock
+## Clocks
 
-X1 is a 100 MHz LVDS oscillator on W19 (P) and W20 (N) of bank 14. The bank runs at 3.3 V, so the FPGA's own termination can't be used: R4 (100R) sits at the balls instead. In the constraints:
+| | X1 | X3 |
+|---|---|---|
+| For | your logic | the DDR3 controller (MIG system clock) |
+| Balls | W19 (P), W20 (N), bank 14 | H3 (P), G3 (N), bank 35 |
+| Ports | `clk100_p`, `clk100_n` | `ddr3_sys_clk_p`, `ddr3_sys_clk_n` |
+| Coupling | direct, R4 (100R) at the balls | AC, biased to 0.675 V, R77 (100R) at the balls |
+
+Both are 100 MHz LVDS oscillators. AMD wants the controller's system clock in the same I/O column as the memory banks (UG586), so X1 can't be used for it. X3 is AC coupled because bank 35 runs at 1.35 V, and LVDS can go above what its inputs allow.
+
+In the constraints:
 
 ```tcl
 set_property -dict {PACKAGE_PIN W19 IOSTANDARD LVDS_25 DIFF_TERM FALSE} [get_ports clk100_p]
 set_property -dict {PACKAGE_PIN W20 IOSTANDARD LVDS_25 DIFF_TERM FALSE} [get_ports clk100_n]
 create_clock -name clk100 -period 10.000 [get_ports clk100_p]
+
+set_property -dict {PACKAGE_PIN H3 IOSTANDARD DIFF_SSTL135} [get_ports ddr3_sys_clk_p]
+set_property -dict {PACKAGE_PIN G3 IOSTANDARD DIFF_SSTL135} [get_ports ddr3_sys_clk_n]
+create_clock -name ddr3_sys_clk -period 10.000 [get_ports ddr3_sys_clk_p]
 ```
 
 ## Render

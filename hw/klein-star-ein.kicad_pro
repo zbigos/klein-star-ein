@@ -148,7 +148,7 @@
         "max_error": 0.005,
         "min_clearance": 0.0,
         "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.45,
+        "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.2,
         "min_hole_to_hole": 0.2,
@@ -254,6 +254,10 @@
         {
           "diameter": 0.3,
           "drill": 0.2
+        },
+        {
+          "diameter": 0.5,
+          "drill": 0.25
         }
       ],
       "zones_allow_external_fillets": false
@@ -747,6 +751,18 @@
       ],
       "/ch0_bank35/CH0_DQS1_P": [
         "DDR3_CH0_B1_DQS"
+      ],
+      "/ch0_bank35/CH0_SYSCLK_N": [
+        "DIFF_100R"
+      ],
+      "/ch0_bank35/CH0_SYSCLK_P": [
+        "DIFF_100R"
+      ],
+      "/ch0_bank35/X3_OUT_N": [
+        "DIFF_100R"
+      ],
+      "/ch0_bank35/X3_OUT_P": [
+        "DIFF_100R"
       ],
       "CH0_A0": [
         "DDR3_CH0_ADDR"

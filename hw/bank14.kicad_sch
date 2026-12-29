@@ -10592,7 +10592,7 @@
 		)
 		(uuid "2670d4bc-156b-5d36-83b7-99a0f3acef5c")
 	)
-	(text "System clock: 100 MHz LVDS oscillator into W19/W20 (IO_L12_T1_MRCC_14), LVDS_25 with DIFF_TERM off:"
+	(text "User clock: 100 MHz LVDS oscillator into W19/W20 (IO_L12_T1_MRCC_14), LVDS_25 with DIFF_TERM off:"
 		(exclude_from_sim no)
 		(at 124.78 28.8 0)
 		(effects
@@ -10614,7 +10614,7 @@
 		)
 		(uuid "8b348d5c-0220-5f76-9702-d8edc754e4f1")
 	)
-	(text "100R at the balls, as the bank runs at 3.3 V. MIG takes sys/ref clocks from an MMCM on it ('No Buffer')."
+	(text "100R at the balls, as the bank runs at 3.3 V. The DDR3 controller has its own, X3 on bank 35."
 		(exclude_from_sim no)
 		(at 124.78 31.3 0)
 		(effects

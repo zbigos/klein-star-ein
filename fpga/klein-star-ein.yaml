@@ -10,6 +10,7 @@ blocks:
     type: ddr3l
     width: 16
     edge: left
+    sys_clk: true    # X3, AC coupled. Has to be in the I/O column of banks 34 and 35, so clk100 cannot do this
     addr_bank: 34
     addr_lanes: [0, 1, 2]
     byte_lanes: [35.T3, 35.T0]    # byte 0 is U2, byte 1 is U3
@@ -22,7 +23,9 @@ blocks:
       uart_tx: {dir: out}
       uart_rx: {dir: in}
   # PMODs: io[0..3] are socket pins 1 to 4, io[4..7] are pins 7 to 10.
-  # Pins 1/2, 3/4, 7/8 and 9/10 are P/N pairs, and io[0] is always clock-capable.
+  # PMOD1 to PMOD3: socket pins 1/2, 3/4, 7/8 and 9/10 are P/N pairs. PMOD3 has 1/2 the other way round (N, P).
+  # PMOD4 was reordered in layout: only 7/8 and 9/10 are pairs, both N, P.
+  # Single-ended clock inputs: io[0], on PMOD3 io[1], on PMOD4 io[2].
   # Every PMOD is within one bank.
   - {name: pmod1, kind: gpio, std: LVCMOS33, signals: {pmod1_io: 8}}    # J5, bottom edge right
   - {name: pmod2, kind: gpio, std: LVCMOS33, signals: {pmod2_io: 8}}    # J7, bottom edge left
@@ -45,7 +48,7 @@ pins: {
   "ddr3_dq[6]": M6, "ddr3_dq[7]": N2, "ddr3_dq[8]": C2, "ddr3_dq[9]": D2,
   "ddr3_dq[10]": B2, "ddr3_dq[11]": F3, "ddr3_dq[12]": B1, "ddr3_dq[13]": G1,
   "ddr3_dq[14]": A1, "ddr3_dq[15]": F1,
-  clk100_p: W19, uart_tx: F13, uart_rx: F14,
+  ddr3_sys_clk_p: H3, clk100_p: W19, uart_tx: F13, uart_rx: F14,
   # pmod1
   "pmod1_io[0]": V13, "pmod1_io[1]": V14, "pmod1_io[2]": Y16, "pmod1_io[3]": AA16,
   "pmod1_io[4]": AB16, "pmod1_io[5]": AB17, "pmod1_io[6]": AA15, "pmod1_io[7]": AB15,
@@ -53,11 +56,11 @@ pins: {
   "pmod2_io[0]": Y11, "pmod2_io[1]": Y12, "pmod2_io[2]": AA9, "pmod2_io[3]": AB10,
   "pmod2_io[4]": AB11, "pmod2_io[5]": AB12, "pmod2_io[6]": AA10, "pmod2_io[7]": AA11,
   # pmod3
-  "pmod3_io[0]": J20, "pmod3_io[1]": J21, "pmod3_io[2]": L19, "pmod3_io[3]": L20,
-  "pmod3_io[4]": K21, "pmod3_io[5]": K22, "pmod3_io[6]": M21, "pmod3_io[7]": L21,
+  "pmod3_io[0]": J21, "pmod3_io[1]": J20, "pmod3_io[2]": K21, "pmod3_io[3]": K22,
+  "pmod3_io[4]": L19, "pmod3_io[5]": L20, "pmod3_io[6]": M21, "pmod3_io[7]": L21,
   # pmod4
-  "pmod4_io[0]": E19, "pmod4_io[1]": D19, "pmod4_io[2]": E21, "pmod4_io[3]": D21,
-  "pmod4_io[4]": G21, "pmod4_io[5]": G22, "pmod4_io[6]": F19, "pmod4_io[7]": F20,
+  "pmod4_io[0]": D21, "pmod4_io[1]": D19, "pmod4_io[2]": E19, "pmod4_io[3]": E21,
+  "pmod4_io[4]": F20, "pmod4_io[5]": F19, "pmod4_io[6]": G22, "pmod4_io[7]": G21,
   # leds: led[n] drives Dn. The order follows the bus on the board
   "led[1]": C18, "led[2]": E22, "led[3]": A21, "led[4]": C19,
   "led[5]": B22, "led[6]": B21, "led[7]": D22, "led[8]": C22,

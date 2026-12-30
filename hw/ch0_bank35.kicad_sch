@@ -2238,6 +2238,280 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Murata_GRM_0402:GRM155R71C223KA01D"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GRM155R71C223KA01D"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Murata_MLCC:C_Murata_0402_1005Metric_T0.5_X7R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://pim.murata.com/en-global/pim/details/?partNum=GRM155R71C223KA01"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "22nF ±10% 16 V X7R 0402 Murata GRM MLCC (general purpose), 1x0.5x0.5 mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Spec" "22nF 16V X7R"
+				(at 0 -1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Murata"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "GRM155R71C223KA01D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Capacitance" "22nF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Tolerance" "±10%"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage" "16 V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Dielectric" "X7R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Size" "0402 (1x0.5x0.5 mm)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Operating temperature" "-55 to 125 C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Series" "GRM (general purpose)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Applications" "Consumer equipment, Industrial Equipment, Automotive infotainment/comfort equipment, Medical equipment [GHTF A/B/C] except for implant equipment"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor ceramic MLCC Murata GRM X7R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_Murata_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GRM155R71C223KA01D_0_1"
+				(polyline
+					(pts
+						(xy -0.3048 1.016) (xy -0.3048 -1.016)
+					)
+					(stroke
+						(width 0.4064)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.3048 1.016) (xy 0.3048 -1.016)
+					)
+					(stroke
+						(width 0.4064)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GRM155R71C223KA01D_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 2.032)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 2.032)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Panasonic_ERJ_0402:ERJ2RKF2400X"
 			(pin_numbers
 				(hide yes)
@@ -20339,7 +20613,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Murata_GRM_0402:GRM155R71C104KA88D")
+		(lib_id "Murata_GRM_0402:GRM155R71C223KA01D")
 		(at 259.08 87.63 270)
 		(unit 1)
 		(body_style 1)
@@ -20360,7 +20634,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "GRM155R71C104KA88D"
+		(property "Value" "GRM155R71C223KA01D"
 			(at 259.08 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -20382,7 +20656,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/en-global/pim/details/?partNum=GRM155R71C104KA88"
+		(property "Datasheet" "https://pim.murata.com/en-global/pim/details/?partNum=GRM155R71C223KA01"
 			(at 259.08 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -20393,7 +20667,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF ±10% 16 V X7R 0402 Murata GRM MLCC (general purpose), 1x0.5x0.5 mm"
+		(property "Description" "22nF ±10% 16 V X7R 0402 Murata GRM MLCC (general purpose), 1x0.5x0.5 mm"
 			(at 259.08 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -20404,7 +20678,7 @@
 				)
 			)
 		)
-		(property "Spec" "100nF 16V X7R"
+		(property "Spec" "22nF 16V X7R"
 			(at 259.08 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -20426,7 +20700,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM155R71C104KA88D"
+		(property "MPN" "GRM155R71C223KA01D"
 			(at 259.08 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -20437,7 +20711,7 @@
 				)
 			)
 		)
-		(property "Capacitance" "100nF"
+		(property "Capacitance" "22nF"
 			(at 261.18 88.83 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20541,7 +20815,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Murata_GRM_0402:GRM155R71C104KA88D")
+		(lib_id "Murata_GRM_0402:GRM155R71C223KA01D")
 		(at 250.19 87.63 270)
 		(unit 1)
 		(body_style 1)
@@ -20562,7 +20836,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "GRM155R71C104KA88D"
+		(property "Value" "GRM155R71C223KA01D"
 			(at 250.19 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -20584,7 +20858,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/en-global/pim/details/?partNum=GRM155R71C104KA88"
+		(property "Datasheet" "https://pim.murata.com/en-global/pim/details/?partNum=GRM155R71C223KA01"
 			(at 250.19 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -20595,7 +20869,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF ±10% 16 V X7R 0402 Murata GRM MLCC (general purpose), 1x0.5x0.5 mm"
+		(property "Description" "22nF ±10% 16 V X7R 0402 Murata GRM MLCC (general purpose), 1x0.5x0.5 mm"
 			(at 250.19 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -20606,7 +20880,7 @@
 				)
 			)
 		)
-		(property "Spec" "100nF 16V X7R"
+		(property "Spec" "22nF 16V X7R"
 			(at 250.19 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -20628,7 +20902,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM155R71C104KA88D"
+		(property "MPN" "GRM155R71C223KA01D"
 			(at 250.19 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -20639,7 +20913,7 @@
 				)
 			)
 		)
-		(property "Capacitance" "100nF"
+		(property "Capacitance" "22nF"
 			(at 252.29 88.83 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24592,7 +24866,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Murata_GRM_0402:GRM155R71C104KA88D")
+		(lib_id "Murata_GRM_0402:GRM155R71C223KA01D")
 		(at 176.53 88.9 270)
 		(unit 1)
 		(body_style 1)
@@ -24613,7 +24887,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "GRM155R71C104KA88D"
+		(property "Value" "GRM155R71C223KA01D"
 			(at 176.53 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -24635,7 +24909,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/en-global/pim/details/?partNum=GRM155R71C104KA88"
+		(property "Datasheet" "https://pim.murata.com/en-global/pim/details/?partNum=GRM155R71C223KA01"
 			(at 176.53 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -24646,7 +24920,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF ±10% 16 V X7R 0402 Murata GRM MLCC (general purpose), 1x0.5x0.5 mm"
+		(property "Description" "22nF ±10% 16 V X7R 0402 Murata GRM MLCC (general purpose), 1x0.5x0.5 mm"
 			(at 176.53 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -24657,7 +24931,7 @@
 				)
 			)
 		)
-		(property "Spec" "100nF 16V X7R"
+		(property "Spec" "22nF 16V X7R"
 			(at 176.53 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -24679,7 +24953,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM155R71C104KA88D"
+		(property "MPN" "GRM155R71C223KA01D"
 			(at 176.53 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -24690,7 +24964,7 @@
 				)
 			)
 		)
-		(property "Capacitance" "100nF"
+		(property "Capacitance" "22nF"
 			(at 178.63 90.1 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25589,7 +25863,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Murata_GRM_0402:GRM155R71C104KA88D")
+		(lib_id "Murata_GRM_0402:GRM155R71C223KA01D")
 		(at 167.64 88.9 270)
 		(unit 1)
 		(body_style 1)
@@ -25610,7 +25884,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "GRM155R71C104KA88D"
+		(property "Value" "GRM155R71C223KA01D"
 			(at 167.64 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -25632,7 +25906,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/en-global/pim/details/?partNum=GRM155R71C104KA88"
+		(property "Datasheet" "https://pim.murata.com/en-global/pim/details/?partNum=GRM155R71C223KA01"
 			(at 167.64 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -25643,7 +25917,7 @@
 				)
 			)
 		)
-		(property "Description" "100nF ±10% 16 V X7R 0402 Murata GRM MLCC (general purpose), 1x0.5x0.5 mm"
+		(property "Description" "22nF ±10% 16 V X7R 0402 Murata GRM MLCC (general purpose), 1x0.5x0.5 mm"
 			(at 167.64 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -25654,7 +25928,7 @@
 				)
 			)
 		)
-		(property "Spec" "100nF 16V X7R"
+		(property "Spec" "22nF 16V X7R"
 			(at 167.64 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -25676,7 +25950,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM155R71C104KA88D"
+		(property "MPN" "GRM155R71C223KA01D"
 			(at 167.64 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -25687,7 +25961,7 @@
 				)
 			)
 		)
-		(property "Capacitance" "100nF"
+		(property "Capacitance" "22nF"
 			(at 169.74 90.1 90)
 			(show_name no)
 			(do_not_autoplace no)

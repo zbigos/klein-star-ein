@@ -68453,7 +68453,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "GRM155R71C104KA88D"
+		(property "Value" "GRM155R71C223KA01D"
 			(at 0 -1.3 0)
 			(layer "B.Fab")
 			(uuid "7bdbfc83-ea39-4580-a79c-7f850f2476b1")
@@ -68465,7 +68465,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/en-global/pim/details/?partNum=GRM155R71C104KA88"
+		(property "Datasheet" "https://pim.murata.com/en-global/pim/details/?partNum=GRM155R71C223KA01"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -68477,7 +68477,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "100nF ±10% 16 V X7R 0402 Murata GRM MLCC (general purpose), 1x0.5x0.5 mm"
+		(property "Description" "22nF ±10% 16 V X7R 0402 Murata GRM MLCC (general purpose), 1x0.5x0.5 mm"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -68489,7 +68489,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Spec" "100nF 16V X7R"
+		(property "Spec" "22nF 16V X7R"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -68513,7 +68513,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM155R71C104KA88D"
+		(property "MPN" "GRM155R71C223KA01D"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -68525,7 +68525,7 @@
 				)
 			)
 		)
-		(property "Capacitance" "100nF"
+		(property "Capacitance" "22nF"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -88421,7 +88421,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "GRM155R71C104KA88D"
+		(property "Value" "GRM155R71C223KA01D"
 			(at 0 -1.3 90)
 			(layer "B.Fab")
 			(uuid "877f6a86-28ac-48f3-84bb-53782d496f07")
@@ -88433,7 +88433,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/en-global/pim/details/?partNum=GRM155R71C104KA88"
+		(property "Datasheet" "https://pim.murata.com/en-global/pim/details/?partNum=GRM155R71C223KA01"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -88445,7 +88445,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "100nF ±10% 16 V X7R 0402 Murata GRM MLCC (general purpose), 1x0.5x0.5 mm"
+		(property "Description" "22nF ±10% 16 V X7R 0402 Murata GRM MLCC (general purpose), 1x0.5x0.5 mm"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -88457,7 +88457,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Spec" "100nF 16V X7R"
+		(property "Spec" "22nF 16V X7R"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -88481,7 +88481,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM155R71C104KA88D"
+		(property "MPN" "GRM155R71C223KA01D"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -88493,7 +88493,7 @@
 				)
 			)
 		)
-		(property "Capacitance" "100nF"
+		(property "Capacitance" "22nF"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -95780,7 +95780,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "GRM155R71C104KA88D"
+		(property "Value" "GRM155R71C223KA01D"
 			(at 0 -1.3 90)
 			(layer "B.Fab")
 			(uuid "c2263a5c-d76b-4baf-990e-21616b3927f1")
@@ -95792,7 +95792,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/en-global/pim/details/?partNum=GRM155R71C104KA88"
+		(property "Datasheet" "https://pim.murata.com/en-global/pim/details/?partNum=GRM155R71C223KA01"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -95804,7 +95804,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "100nF ±10% 16 V X7R 0402 Murata GRM MLCC (general purpose), 1x0.5x0.5 mm"
+		(property "Description" "22nF ±10% 16 V X7R 0402 Murata GRM MLCC (general purpose), 1x0.5x0.5 mm"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -95816,7 +95816,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Spec" "100nF 16V X7R"
+		(property "Spec" "22nF 16V X7R"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -95840,7 +95840,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM155R71C104KA88D"
+		(property "MPN" "GRM155R71C223KA01D"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -95852,7 +95852,7 @@
 				)
 			)
 		)
-		(property "Capacitance" "100nF"
+		(property "Capacitance" "22nF"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -139226,7 +139226,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "GRM155R71C104KA88D"
+		(property "Value" "GRM155R71C223KA01D"
 			(at 0 -1.3 0)
 			(layer "B.Fab")
 			(uuid "d812a81d-9529-473e-9cfe-911faf315930")
@@ -139238,7 +139238,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/en-global/pim/details/?partNum=GRM155R71C104KA88"
+		(property "Datasheet" "https://pim.murata.com/en-global/pim/details/?partNum=GRM155R71C223KA01"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -139250,7 +139250,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "100nF ±10% 16 V X7R 0402 Murata GRM MLCC (general purpose), 1x0.5x0.5 mm"
+		(property "Description" "22nF ±10% 16 V X7R 0402 Murata GRM MLCC (general purpose), 1x0.5x0.5 mm"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -139262,7 +139262,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Spec" "100nF 16V X7R"
+		(property "Spec" "22nF 16V X7R"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -139286,7 +139286,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM155R71C104KA88D"
+		(property "MPN" "GRM155R71C223KA01D"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -139298,7 +139298,7 @@
 				)
 			)
 		)
-		(property "Capacitance" "100nF"
+		(property "Capacitance" "22nF"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -143618,7 +143618,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "GRM155R71C104KA88D"
+		(property "Value" "GRM155R71C223KA01D"
 			(at 0 -1.3 180)
 			(layer "B.Fab")
 			(uuid "6a8ad16d-7291-4f1e-ab9d-9bd76fcfd7f9")
@@ -143630,7 +143630,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/en-global/pim/details/?partNum=GRM155R71C104KA88"
+		(property "Datasheet" "https://pim.murata.com/en-global/pim/details/?partNum=GRM155R71C223KA01"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -143642,7 +143642,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "100nF ±10% 16 V X7R 0402 Murata GRM MLCC (general purpose), 1x0.5x0.5 mm"
+		(property "Description" "22nF ±10% 16 V X7R 0402 Murata GRM MLCC (general purpose), 1x0.5x0.5 mm"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -143654,7 +143654,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Spec" "100nF 16V X7R"
+		(property "Spec" "22nF 16V X7R"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -143678,7 +143678,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM155R71C104KA88D"
+		(property "MPN" "GRM155R71C223KA01D"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -143690,7 +143690,7 @@
 				)
 			)
 		)
-		(property "Capacitance" "100nF"
+		(property "Capacitance" "22nF"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -145083,7 +145083,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "GRM155R71C104KA88D"
+		(property "Value" "GRM155R71C223KA01D"
 			(at 0 -1.3 90)
 			(layer "B.Fab")
 			(uuid "f0d0ba82-7105-4068-a716-1bb5c80a448d")
@@ -145095,7 +145095,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/en-global/pim/details/?partNum=GRM155R71C104KA88"
+		(property "Datasheet" "https://pim.murata.com/en-global/pim/details/?partNum=GRM155R71C223KA01"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -145107,7 +145107,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "100nF ±10% 16 V X7R 0402 Murata GRM MLCC (general purpose), 1x0.5x0.5 mm"
+		(property "Description" "22nF ±10% 16 V X7R 0402 Murata GRM MLCC (general purpose), 1x0.5x0.5 mm"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -145119,7 +145119,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Spec" "100nF 16V X7R"
+		(property "Spec" "22nF 16V X7R"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -145143,7 +145143,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM155R71C104KA88D"
+		(property "MPN" "GRM155R71C223KA01D"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -145155,7 +145155,7 @@
 				)
 			)
 		)
-		(property "Capacitance" "100nF"
+		(property "Capacitance" "22nF"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -147234,7 +147234,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "GRM155R71C104KA88D"
+		(property "Value" "GRM155R71C223KA01D"
 			(at 0 -1.3 0)
 			(layer "B.Fab")
 			(uuid "ed668795-694e-429e-a280-11d555beb025")
@@ -147246,7 +147246,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/en-global/pim/details/?partNum=GRM155R71C104KA88"
+		(property "Datasheet" "https://pim.murata.com/en-global/pim/details/?partNum=GRM155R71C223KA01"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -147258,7 +147258,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "100nF ±10% 16 V X7R 0402 Murata GRM MLCC (general purpose), 1x0.5x0.5 mm"
+		(property "Description" "22nF ±10% 16 V X7R 0402 Murata GRM MLCC (general purpose), 1x0.5x0.5 mm"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -147270,7 +147270,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Spec" "100nF 16V X7R"
+		(property "Spec" "22nF 16V X7R"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -147294,7 +147294,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM155R71C104KA88D"
+		(property "MPN" "GRM155R71C223KA01D"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -147306,7 +147306,7 @@
 				)
 			)
 		)
-		(property "Capacitance" "100nF"
+		(property "Capacitance" "22nF"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -165262,7 +165262,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "GRM155R71C104KA88D"
+		(property "Value" "GRM155R71C223KA01D"
 			(at 0 -1.3 180)
 			(layer "B.Fab")
 			(uuid "dad53dd2-eafa-43e9-a215-1892bdce249f")
@@ -165274,7 +165274,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/en-global/pim/details/?partNum=GRM155R71C104KA88"
+		(property "Datasheet" "https://pim.murata.com/en-global/pim/details/?partNum=GRM155R71C223KA01"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -165286,7 +165286,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "100nF ±10% 16 V X7R 0402 Murata GRM MLCC (general purpose), 1x0.5x0.5 mm"
+		(property "Description" "22nF ±10% 16 V X7R 0402 Murata GRM MLCC (general purpose), 1x0.5x0.5 mm"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -165298,7 +165298,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Spec" "100nF 16V X7R"
+		(property "Spec" "22nF 16V X7R"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -165322,7 +165322,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM155R71C104KA88D"
+		(property "MPN" "GRM155R71C223KA01D"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -165334,7 +165334,7 @@
 				)
 			)
 		)
-		(property "Capacitance" "100nF"
+		(property "Capacitance" "22nF"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
